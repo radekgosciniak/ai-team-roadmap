@@ -54,3 +54,16 @@ Codex: STOP until a separately scoped independent review/class D task.
 Roadmap coordinator: review implementation report, preserve existing evidence and keep the Master Roadmap current.
 
 References: `MVP-RECONCILIATION-01-RESULT.md`, `MVP-RECONCILIATION-01-ROADMAP-DELTA.md`, `PR103-FOCUSED-INDEPENDENT-REVIEW-HANDOFF.md` in the operator's `C:\AI-Development-Team\reports\TRUSTED-CLI\` directory. These were local reports at reconciliation, not represented here as published artifacts.
+
+## 6. PKG-Q-01 implementation checkpoint — D-PKGQ-01–06 approved
+
+Implementer reports READY FOR INDEPENDENT PKG-Q REVIEW, local candidate `c0de93c` on `3acc17f`, branch `feat/pkg-q-01-qualification-admission-repair`, worktree `C:\AI-Development-Team-pkgq01`. No publication or merge. Q1–Q3 implemented; real Stage C remains separately authorized and outstanding. Reported tests: 17 new PASS, executor 30/30, UI 140 PASS/19 FAIL (also observed on base), Trusted CLI 32 FAIL (classification outstanding), FULL NOT RUN. Evidence not independently verified yet.
+
+- D-PKGQ-01: retain identity probe version range ≥2.1.322, without granting admission.
+- D-PKGQ-02: authorize focused exact-inventory ACL test correction by implementer, not count-only adjustment.
+- D-PKGQ-03: preserve comparative UI failure evidence; unrelated backlog excluded.
+- D-PKGQ-04: classify Trusted CLI failures without unsupported baseline claims or bypasses.
+- D-PKGQ-05: preserve candidate and perform one bounded independent review.
+- D-PKGQ-06: genuine Stage C mandatory; native/real-provider execution separately authorized.
+
+Current next step supersedes section 5: Codex independent PKG-Q review; Claude STOP. SQLite class D remains separate. No formal acceptance or merge authorization.
