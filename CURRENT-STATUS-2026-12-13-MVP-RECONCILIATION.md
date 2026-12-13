@@ -67,3 +67,9 @@ Implementer reports READY FOR INDEPENDENT PKG-Q REVIEW, local candidate `c0de93c
 - D-PKGQ-06: genuine Stage C mandatory; native/real-provider execution separately authorized.
 
 Current next step supersedes section 5: Codex independent PKG-Q review; Claude STOP. SQLite class D remains separate. No formal acceptance or merge authorization.
+
+## 7. Independent PKG-Q review — BLOCKED; D-PKGQ-07–13 approved
+
+Codex reviewed readable worktree source and supplied evidence. Three HIGH findings (qualification evidence, context integrity, protected-record atomicity), two MEDIUM findings (verification side effects, outdated UX copy), plus R-09 record binding, E-03 expiry boundary and exact ACL test correction. All 25 evidence hashes verified; 19 UI failures matched baseline; 31 missing PKI prerequisites; one TC4 failure unresolved. Git ownership restriction prevented independent revision/ancestry/diff verification. No bypass authorized.
+
+Operator approved D-PKGQ-07–13: accept findings, consolidate fixes, authorize affected test corrections, include R-09/E-03/ACL, preserve valid evidence, retain Git verification gap, and perform one bounded delta review. Claude START PKG-Q-FIX-01; Codex STOP. Publication/merge remain blocked; Stage C, native runs, FULL and real providers remain separately authorized. No Functional MVP acceptance.
