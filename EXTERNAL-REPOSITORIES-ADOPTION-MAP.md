@@ -1,12 +1,14 @@
 # External repositories — adoption map for AI Development Team
 
 **Status:** architecture reference / planned evaluation, **NOT IMPLEMENTATION AUTHORIZATION**  
-**Last updated:** 2026-11-28 (AgenticOS + Agenting OS reference candidates; historical checkpoints preserved)  
+**Last updated:** 2026-12-13 (MVP applicability update; historical checkpoints preserved)  
 **Owner:** AI Development Team architecture roadmap  
 **Canonical public roadmap:** [AI Team Roadmap](https://github.com/radekgosciniak/ai-team-roadmap)  
 **Project implementation:** [AI Development Team](https://github.com/radekgosciniak/AI-Development-Team)
 
 This document is a durable record of which externally reviewed projects may be useful, **when** to revisit them and **what must be verified** before implementation. It is a decision register, not a dependency list or permission to copy code.
+
+**CURRENT 2026-12-13:** [Functional MVP reconciliation and D-MVP-21–28](CURRENT-STATUS-2026-12-13-MVP-RECONCILIATION.md). Historical 2026-11 stage remarks below remain as snapshots, not current PR/acceptance status. Actual critical path: PKG-Q → PKG-W → PKG-A → PKG-F → PKG-U → real-agent E2E → MVP acceptance. References remain **conceptual only**; no external code adoption, tooling installation or agent launch authorization.
 
 
 ## 2026-11-28 — External desktop orchestration references: AgenticOS and Agenting OS
@@ -26,11 +28,12 @@ This document is a durable record of which externally reviewed projects may be u
 - **Important security boundary from `SECURITY.md`:** ACP/MCP executables are trusted local processes with user OS permissions, *not OS sandboxes*; manual terminal is unrestricted trusted-user capability outside agent controls; local projects/context/SQLite can be unencrypted; Claude quota reader may access CLI local OAuth access token for usage call (not transmitted to renderer). Treat these as review risks, **not accepted patterns** for our Trust Broker or credential handling.
 - **Maturity and evidence:** `docs/RELEASE_STATUS.md` notes release candidate validation, unsigned installer/clean-machine tests and current-tag checks outstanding; provider doc historical verification is not current authenticated-account proof. Verify pinned source/tests/CI and distribution artifacts before any reliance.
 - **Disposition:** **TARGETED ADAPT / NO MIGRATION**, rank higher than Vstorm for Windows-local Codex/Claude adapter and UI/auth-state comparison; no code reuse, no automatic credential reads, profile copying, fallback bypass, agent launch or permission change. Reevaluate in separately authorized P7 real-agent integration task only.
+- **Functional MVP mapping (2026-12-13):** approved task-first UX, isolated worktree lifecycle, candidate review and operator approval conceptually map to PKG-W/A/F/U. Keep existing P7A reducer + SQLite authority; do not copy Agenting OS code or treat local CLI permissions as an OS sandbox.
 
 ### Cross-project adoption and stage precedence
 - **Priority 1 reference:** AI Evolution Polska for practical Windows Codex app-server/Claude CLI lifecycle, status and consent, model selection and reviewer separation. **Priority 2 reference:** Vstorm for team-level orchestration controls, provider-independent approvals, visuals/budgets/MCP later.
 - **Mandatory before any implementation adoption:** pin specific files/commits and file-level licenses; compare against our existing code and accepted broker contracts, source/side-effect review, SBOM/transitive dependencies, Windows/Tauri integration feasibility, independent security review, operator authorization and measured benefit. Avoid copying Electron IPC or Python backend into Tauri/Rust without a separately approved design.
-- **Current work unaffected:** P7A-3 browser-only Workflow UI independently reviewed FIX-01 at local `9a57aea590bce305933f1dc5d5a2f3448b6c5e1e`, READY FOR OPERATOR ACCEPTANCE (not operator-accepted by this entry); PR83 Draft/P0-P9 incomplete/P2 blocked/CL-P2 inactive; P7A-1 E-01 blocked; P7A-2A design accepted but P7A-2B/C unauthorized; no actual agents or FULL authorized.
+- **Historical snapshot (2026-11-28; superseded by 2026-12-13 checkpoint):** P7A-3 browser-only Workflow UI independently reviewed FIX-01 at local `9a57aea590bce305933f1dc5d5a2f3448b6c5e1e`, READY FOR OPERATOR ACCEPTANCE (not operator-accepted by this entry); PR83 Draft/P0-P9 incomplete/P2 blocked/CL-P2 inactive; P7A-1 E-01 blocked; P7A-2A design accepted but P7A-2B/C unauthorized; no actual agents or FULL authorized.
 - **No new stage or work item now:** register references only; next substantive work follows existing MVP acceptance and separately authorized integration sequence.
 
 ## 2026-11-22 — ECC (Everything Claude Code): high-priority targeted adoption review
@@ -97,6 +100,9 @@ Original local study: `C:\AI-Development-Team\reports\AION-ANALYSIS\AION-ARCHITE
 6. This register does not change state of P3-1A1 Recovery, P6-A, W3.3 or AGCAT-2 native acceptance, and grants **no authorization** for further PR merges, automatic agent execution or new implementation work. PR #51 was merged under its separate explicit authorization.
 
 ## Next concrete decision points
+
+> **Historical planning snapshot.** Text describing AGCAT-3, CC-INT-01 and P7A as not started is superseded by [2026-12-13 Functional MVP state](CURRENT-STATUS-2026-12-13-MVP-RECONCILIATION.md). Current priority is PKG-Q, not a new external-repository adoption round.
+
 
 - **Completed 2026-11-09:** AGCAT-1/2 + AGCAT-UI-01 merged in [PR #51](https://github.com/radekgosciniak/AI-Development-Team/pull/51), merge `56c530ca5bcccc79b0a65f22e77e11b125eafcea` (source head `deeed3b4d5428a65e44b91bf0f0907ad5d01dfb9`). Functional native acceptance and F-01 retest passed; W-3 high-assurance and custody C remain explicitly open and were not formal merge gates.
 - **Next planned: CC-INT-01 (NOT STARTED / not yet authorized):** independently trace AI Provider Accounts → Agent Catalog → Tasks → Execution → Sessions; classify each edge IMPLEMENTED / PARTIAL / MOCK / MISSING with source-backed evidence, then run synthetic automated integration tests only within authorized boundaries. The audit must not claim real agent launch, verified CLI-account switching or live sessions without proof.
