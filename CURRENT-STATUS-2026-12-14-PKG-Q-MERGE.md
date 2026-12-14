@@ -32,7 +32,11 @@ FULL on `d6d0c51` exited 101 after 1,270 s. **1,205 passed, 33 failed, 9 ignored
 
 **PKG-Q-POST-MERGE-VERIFY-01 • PASS.** Codex confirmed the ordered parents, matching trees, history and file counts, both PR dispositions and all evidence hashes. All four worktree branches and HEADs matched. Ownership restrictions limited independent status checks in three linked worktrees. No regression suites were rerun.
 
-## Next steps
+## Decision update
+
+The owner approved [the native qualification decisions](PKG-Q-NATIVE-DECISIONS-2026-12-14.md) after this checkpoint. Start with NQ-1. All real execution approvals remain closed.
+
+## Next steps at the time of merge
 
 1. Prepare a native qualification design for operator review. Address Stage C (D-S0-3), B-3, Codex B-2 and A-4/A-5, MXC revalidation and representative package timing. Consult the [external repository map](EXTERNAL-REPOSITORIES-ADOPTION-MAP.md).
 2. Native qualification, provider execution and real-agent E2E require separate authorization. PKG-Q and SQLite class D feed PKG-W → PKG-A → PKG-F → PKG-U → real-agent E2E → MVP acceptance → Verstano pilot.
