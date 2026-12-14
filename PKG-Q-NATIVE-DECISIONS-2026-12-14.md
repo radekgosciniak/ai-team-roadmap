@@ -1,6 +1,6 @@
 # Native qualification decisions · 14 December 2026
 
-**NQ-1 acceptance is blocked. The owner approved D-NQ-30–37 for NQ-1-FIX-02 and parallel TEST-INFRA-01 planning, followed by separate PKG-1 authorization.** The owner approved D-NQ-01–10 and D-NQ-12–20 with the conditions below. D-NQ-11 is deferred to NQ-8. Implementation authority covers NQ-1 through NQ-4 with synthetic validation only. All AUTH-NQ-A–F remain closed.
+**B3.1 is the only remaining NQ-1 implementation blocker. D-NQ-38–45 authorize architecture analysis. No installation design has been selected.** The owner approved D-NQ-01–10 and D-NQ-12–20 with the conditions below. D-NQ-11 is deferred to NQ-8. Implementation authority covers NQ-1 through NQ-4 with synthetic validation only. All AUTH-NQ-A–F remain closed.
 
 [Verified merge checkpoint](CURRENT-STATUS-2026-12-14-PKG-Q-MERGE.md) · [External references](EXTERNAL-REPOSITORIES-ADOPTION-MAP.md)
 
@@ -74,11 +74,32 @@ Codex reviewed local candidate `dcafbee9613e7bdbc6f0f674f6e72602d5759132`. All 2
 | D-NQ-36 | Authorize bounded synthetic recovery diagnostics with fresh short fixture roots. If failures persist compare with f861b7a under equivalent conditions. Keep the RT13 collector case separate. |
 | D-NQ-37 | One NQ-1-FIX-02 package followed by independent review of B3, B4, recovery evidence and direct regressions. Hold NQ-2 and NQ-3 integration until acceptance. |
 
-### Parallel assignments
+### Historical assignments before the FIX-02 review
 
 - **Claude A** owns candidate changes, tests and FIX-02 evidence. The 36 earlier failures included 35 missing fixture cases and one collector-specific W6 test. The independent run excluding W6 yielded 2 passes and 34 access refusals. Cause unresolved.
 - **Claude B** completed static planning and may implement [TEST-INFRA-PKG-1](TEST-INFRA-01-DECISIONS.md) in a dedicated worktree. Lightweight synthetic runner tests only. Claude A owns recovery diagnostics.
 - **Codex** waits for FIX-02. Infrastructure planning does not gate the review. No FULL, publication or native execution is authorized by these decisions.
+
+## FIX-02 review and approved decisions · 14 December 2026
+
+Codex reviewed local candidate `81d924fe6cb193a1601c530d5abc3948ed2ebac5`. All 19 evidence hashes and three patches were verified. Ownership restrictions limited independent worktree status checks. The review found that a current permissions snapshot alone cannot establish continuous package protection.
+
+| ID | Owner decision |
+|---|---|
+| D-NQ-38 | Close B4 and accept the bounded 36/36 recovery result. Keep the RT13 W6 collector case separate. The earlier access refusals remain unexplained. The executable hash transcription discrepancy limits evidence attribution. Preserve the original transcript. |
+| D-NQ-39 | Ratify OD-2 for RESULT §6 items 4–6 only. Keep the private fixture and scoped test-only installer model with unmodified production controls. |
+| D-NQ-40 | Include launch_integrity.rs in the harness digest before generating real evidence. Document requalification effects and preserve historical readability. |
+| D-NQ-41 | NQ-6 must explain unverifiable installation protection in Polish and English before consent. Retain the authoritative check on every attempt. |
+| D-NQ-42 | B3.1 remains the sole NQ-1 implementation blocker. Protected machine-wide installations are an initial compatibility target only when their actual provenance and continuous protection are established. |
+| D-NQ-43 | NQ-1-B3-ARCH-01 compares managed provider storage with alternative approaches. Design and static analysis only. |
+| D-NQ-44 | Use the same criteria for security, installation, privileges, updates, licensing, user experience, cost and Windows feasibility. |
+| D-NQ-45 | Technical plans for NQ-2 and NQ-3 may proceed in parallel. Integration waits for B3.1 closure and independent verification. |
+
+### NQ-1-B3-ARCH-01
+
+Compare a verified machine-wide installation, a Command Center managed copy, an official standalone distribution if available, an isolated environment and a fifth approach grounded in the [reference map](EXTERNAL-REPOSITORIES-ADOPTION-MAP.md). Separate evidence about source authenticity from protection through each launch and retry. A new copy requires its own installation identity and qualification. Report unproven assumptions and the smallest viable route to a first Claude task.
+
+No FIX-03 implementation, installer, permission changes, account provisioning, provider execution or native tests are authorized by this decision. The independent [TEST-INFRA-PKG-1](TEST-INFRA-01-DECISIONS.md) review is pending.
 
 ## Delivery sequence
 

@@ -1,6 +1,6 @@
 # TEST-INFRA-01 • Approved decisions for PKG-1
 
-**Claude B may implement PKG-1 in a dedicated local worktree.** Claude A retains ownership of [NQ-1-FIX-02 and recovery diagnostics](PKG-Q-NATIVE-DECISIONS-2026-12-14.md). The two workstreams are independent. This register records the owner's decisions after the static plan. It supersedes conflicting PKG-1 proposals in the local planning reports.
+**PKG-1 is implemented locally at eecfdbd. Independent review is pending.** [NQ-1 installation analysis](PKG-Q-NATIVE-DECISIONS-2026-12-14.md) proceeds independently. This register records the owner's decisions after the static plan. It supersedes conflicting PKG-1 proposals in the local planning reports.
 
 | ID | Decision |
 |---|---|
