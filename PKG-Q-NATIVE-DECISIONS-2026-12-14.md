@@ -1,6 +1,6 @@
 # Native qualification decisions · 14 December 2026
 
-**Current work is NQ-1.** The owner approved D-NQ-01–10 and D-NQ-12–20 with the conditions below. D-NQ-11 is deferred to NQ-8. Implementation authority covers NQ-1 through NQ-4 with synthetic validation only. All AUTH-NQ-A–F remain closed.
+**NQ-1 acceptance is blocked. The owner approved D-NQ-21–29 for NQ-1-FIX-01.** The owner approved D-NQ-01–10 and D-NQ-12–20 with the conditions below. D-NQ-11 is deferred to NQ-8. Implementation authority covers NQ-1 through NQ-4 with synthetic validation only. All AUTH-NQ-A–F remain closed.
 
 [Verified merge checkpoint](CURRENT-STATUS-2026-12-14-PKG-Q-MERGE.md) · [External references](EXTERNAL-REPOSITORIES-ADOPTION-MAP.md)
 
@@ -11,7 +11,7 @@ The implementation baseline is [c973439](https://github.com/radekgosciniak/AI-De
 | ID | Owner decision |
 |---|---|
 | D-NQ-01 | B. Qualify Claude first. Codex proceeds independently on the shared framework. Both providers retain their required checks. |
-| D-NQ-02 | Implement NQ-1–4 with synthetic fixtures only. Begin with NQ-1. |
+| D-NQ-02 | Implement NQ-1–4 with synthetic fixtures only. Hold NQ-2 and NQ-3 integration until the NQ-1 corrections pass independent review. |
 | D-NQ-03 | A. Bind qualification to an installation. Each work account still requires a fresh verified identity at Start. |
 | D-NQ-04 | A. One dedicated qualification account per provider for A/B/C, with an isolated logged-out fixture for B-3. |
 | D-NQ-05 | The operator signs in through the existing official flow into an isolated managed profile after AUTH-NQ-A. |
@@ -30,6 +30,34 @@ The implementation baseline is [c973439](https://github.com/radekgosciniak/AI-De
 | D-NQ-18 | A, conditional. At expiry during consent, allow one automatic re-probe. Require age strictly below 60,000 ms and unchanged account, identity, installation, qualification digest, task and permissions. Changes require new consent. |
 | D-NQ-19 | Modified A. Prepare requalification automatically after updates. A+B launches still require D-NQ-06 consent and C always requires separate consent. |
 | D-NQ-20 | A. Keep NB-01, NB-02 and TEST-INFRA-01 independent. Prefer test environment improvements before NQ-3 validation. |
+
+## NQ-1 review and corrective decisions · 14 December 2026
+
+Independent review of local candidate `f861b7a883394f503e146cee0e39567a376d8fe3` found four blockers. GAP-03 passed. Submitted patches and evidence hashes were verified. Git ownership limited independent verification of worktree cleanliness.
+
+| ID | Approved scope |
+|---|---|
+| D-NQ-21 | Correct B1–B4 together in NQ-1-FIX-01. Validate synthetically. |
+| D-NQ-22 | B1/B2. Remove account selection from the qualification IPC request. The backend resolves a unique dedicated binding for the provider. |
+| D-NQ-23 | Distinguish work and qualification purposes in trusted state. Never promote existing accounts automatically. Refuse missing, ambiguous, wrong-purpose or changed bindings. Exclude qualification accounts from work selection. Disclose only verified facts. |
+| D-NQ-24 | Adapt only test expectations that encode the invalid IPC contract. Preserve negative assertions and all unrelated acceptance criteria. Document the before/after mapping. |
+| D-NQ-25 | B3. Bind every actual launch and retry to the approved executable, installation and package under effective holds. Refuse changes or unverifiable identity before child creation. |
+| D-NQ-26 | B4. Compare the actual child environment digest with its approved stage before creation. Authenticate measured digests in launch and observation evidence. Preserve confidentiality and verify historical evidence without recreating old temporary paths. |
+| D-NQ-27 | Retain IntakeScope for now. Track future refactoring separately. |
+| D-NQ-28 | Test real command deserialization for changed critical IPC contracts using synthetic state and fake confirmation. Preserve backend control of consent. |
+| D-NQ-29 | Independently review B1–B4 and direct regressions before integrating NQ-2 or NQ-3. |
+
+### Follow-ups outside the correction
+
+| ID | Backlog |
+|---|---|
+| NQ-NB-01 | Replace ambient intake with an explicit typed dependency. |
+| NQ-NB-02 | Localize native confirmation windows in Polish and English. |
+| NQ-NB-03 | Distinguish authorizations from actual process starts. |
+| NQ-NB-04 | Align Rust and TypeScript diagnostic categories. |
+| NQ-NB-05 | Explain repeated calls and retries in the operator disclosure. |
+
+Before AUTH-NQ-A, assess account licensing and isolated profile options. D-NQ-04 remains in force. No provisioning, login or native execution is authorized.
 
 ## Delivery sequence
 

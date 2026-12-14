@@ -1,14 +1,14 @@
 # External repositories — adoption map for AI Development Team
 
 **Status:** architecture reference / planned evaluation, **NOT IMPLEMENTATION AUTHORIZATION**  
-**Last updated:** 2026-12-14 (PKG-Q merge update; historical checkpoints preserved)  
+**Last updated:** 2026-12-14 (NQ-1 review update; historical checkpoints preserved)  
 **Owner:** AI Development Team architecture roadmap  
 **Canonical public roadmap:** [AI Team Roadmap](https://github.com/radekgosciniak/ai-team-roadmap)  
 **Project implementation:** [AI Development Team](https://github.com/radekgosciniak/AI-Development-Team)
 
 This document is a durable record of which externally reviewed projects may be useful, **when** to revisit them and **what must be verified** before implementation. It is a decision register, not a dependency list or permission to copy code.
 
-**Current checkpoint, 14 December 2026.** [PR #104 merged, post-merge integrity verified](CURRENT-STATUS-2026-12-14-PKG-Q-MERGE.md). [NQ-1–4 decisions](PKG-Q-NATIVE-DECISIONS-2026-12-14.md) allow synthetic validation only. Use Agenting OS to distinguish reported and verified state, AionCore for probe error categories and ECC for ordered evidence diagnostics. No external code adoption is authorized. Stage C and provider execution require separate authorization.
+**Current checkpoint, 14 December 2026.** [PR #104 merged, post-merge integrity verified](CURRENT-STATUS-2026-12-14-PKG-Q-MERGE.md). [NQ-1–4 decisions](PKG-Q-NATIVE-DECISIONS-2026-12-14.md) allow synthetic validation only. NQ-1-FIX-01 applies the verified-state distinction to account purpose and ordered checks to each launch. NQ-2 and NQ-3 integration awaits independent review. Use Agenting OS to distinguish reported and verified state, AionCore for probe error categories and ECC for ordered evidence diagnostics. No external code adoption is authorized. Stage C and provider execution require separate authorization.
 
 **Prior baseline, 13 December 2026.** [Functional MVP reconciliation and D-MVP-21–28](CURRENT-STATUS-2026-12-13-MVP-RECONCILIATION.md). Historical 2026-11 stage remarks below remain as snapshots, not current PR/acceptance status. Actual critical path: PKG-Q → PKG-W → PKG-A → PKG-F → PKG-U → real-agent E2E → MVP acceptance. References remain **conceptual only**; no external code adoption, tooling installation or agent launch authorization.
 
