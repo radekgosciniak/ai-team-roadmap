@@ -1,5 +1,7 @@
 # CURRENT STATUS — 2026-12-13 — Functional MVP reconciliation
 
+> For PKG-Q, see the [14 December merge checkpoint](CURRENT-STATUS-2026-12-14-PKG-Q-MERGE.md). The status below records the earlier decision history.
+
 **Status:** implementation roadmap approved; Functional MVP **NOT ACCEPTED**.  
 **Supersedes as current snapshot:** [2026-11-30 blockers cleared](CURRENT-STATUS-2026-11-30-BLOCKERS-CLEARED.md). Historical acceptance records remain unchanged.  
 **Basis:** Claude's static-only `MVP-RECONCILIATION-01` and operator decisions D-MVP-21–28. No new builds, tests, native runs or independent reviews were performed for this roadmap update.

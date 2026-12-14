@@ -1,14 +1,16 @@
 # External repositories — adoption map for AI Development Team
 
 **Status:** architecture reference / planned evaluation, **NOT IMPLEMENTATION AUTHORIZATION**  
-**Last updated:** 2026-12-13 (MVP applicability update; historical checkpoints preserved)  
+**Last updated:** 2026-12-14 (PKG-Q merge update; historical checkpoints preserved)  
 **Owner:** AI Development Team architecture roadmap  
 **Canonical public roadmap:** [AI Team Roadmap](https://github.com/radekgosciniak/ai-team-roadmap)  
 **Project implementation:** [AI Development Team](https://github.com/radekgosciniak/AI-Development-Team)
 
 This document is a durable record of which externally reviewed projects may be useful, **when** to revisit them and **what must be verified** before implementation. It is a decision register, not a dependency list or permission to copy code.
 
-**CURRENT 2026-12-13:** [Functional MVP reconciliation and D-MVP-21–28](CURRENT-STATUS-2026-12-13-MVP-RECONCILIATION.md). Historical 2026-11 stage remarks below remain as snapshots, not current PR/acceptance status. Actual critical path: PKG-Q → PKG-W → PKG-A → PKG-F → PKG-U → real-agent E2E → MVP acceptance. References remain **conceptual only**; no external code adoption, tooling installation or agent launch authorization.
+**Current checkpoint, 14 December 2026.** [PR #104 merged, post-merge verification pending](CURRENT-STATUS-2026-12-14-PKG-Q-MERGE.md). Review relevant references for native qualification design only. Stage C and provider execution require separate authorization.
+
+**Prior baseline, 13 December 2026.** [Functional MVP reconciliation and D-MVP-21–28](CURRENT-STATUS-2026-12-13-MVP-RECONCILIATION.md). Historical 2026-11 stage remarks below remain as snapshots, not current PR/acceptance status. Actual critical path: PKG-Q → PKG-W → PKG-A → PKG-F → PKG-U → real-agent E2E → MVP acceptance. References remain **conceptual only**; no external code adoption, tooling installation or agent launch authorization.
 
 
 ## 2026-11-28 — External desktop orchestration references: AgenticOS and Agenting OS
