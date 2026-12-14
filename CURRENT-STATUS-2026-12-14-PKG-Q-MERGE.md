@@ -1,6 +1,6 @@
 # PKG-Q • 14 December 2026
 
-**PR #104 merged. Independent post-merge verification pending. Functional MVP remains open.**
+**PR #104 merged. Independent post-merge verification passed. Functional MVP remains open.**
 
 This checkpoint supersedes the [13 December snapshot](CURRENT-STATUS-2026-12-13-MVP-RECONCILIATION.md) for PKG-Q. Earlier evidence and all other acceptance decisions stand.
 
@@ -28,11 +28,14 @@ FULL on `d6d0c51` exited 101 after 1,270 s. **1,205 passed, 33 failed, 9 ignored
 - TC4 passed in a separate diagnostic with Windows System32 ahead of GNU timeout on PATH. The original FULL failure remains in the count.
 - The other 36 recovery tests passed with a short isolated fixture root.
 
+## Independent verification
+
+**PKG-Q-POST-MERGE-VERIFY-01 • PASS.** Codex confirmed the ordered parents, matching trees, history and file counts, both PR dispositions and all evidence hashes. All four worktree branches and HEADs matched. Ownership restrictions limited independent status checks in three linked worktrees. No regression suites were rerun.
+
 ## Next steps
 
-1. Codex independently verifies the merge parents, tree equality, changed files, PR disposition and evidence hashes. Preserve all worktrees and local changes.
-2. Prepare a native qualification design for operator review. Address Stage C (D-S0-3), B-3, Codex B-2 and A-4/A-5, MXC revalidation and representative package timing. Consult the [external repository map](EXTERNAL-REPOSITORIES-ADOPTION-MAP.md).
-3. Native qualification, provider execution and real-agent E2E require separate authorization. PKG-Q and SQLite class D feed PKG-W → PKG-A → PKG-F → PKG-U → real-agent E2E → MVP acceptance → Verstano pilot.
+1. Prepare a native qualification design for operator review. Address Stage C (D-S0-3), B-3, Codex B-2 and A-4/A-5, MXC revalidation and representative package timing. Consult the [external repository map](EXTERNAL-REPOSITORIES-ADOPTION-MAP.md).
+2. Native qualification, provider execution and real-agent E2E require separate authorization. PKG-Q and SQLite class D feed PKG-W → PKG-A → PKG-F → PKG-U → real-agent E2E → MVP acceptance → Verstano pilot.
 
 ## Open backlog
 
