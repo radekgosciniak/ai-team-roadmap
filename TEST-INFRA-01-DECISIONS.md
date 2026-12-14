@@ -1,6 +1,6 @@
 # TEST-INFRA-01 • Approved decisions for PKG-1
 
-**PKG-1 is blocked after independent review of eecfdbd. The owner approved TEST-INFRA-PKG-1-FIX-01. Publication and product-suite use remain on hold.** [NQ-1 installation analysis](PKG-Q-NATIVE-DECISIONS-2026-12-14.md) proceeds independently. This register records the owner's decisions after the static plan. It supersedes conflicting PKG-1 proposals in the local planning reports.
+**PKG-1 remains blocked after independent review of FIX-01 at 8604d02.** All five original reproductions passed. Additional failures affect child exit preservation, evidence completeness and privacy. Independent synthetic tests passed 66/68 with CIM and Git ownership limitations. Awaiting Claude B's FIX-02 report. Publication, adoption and FULL remain on hold. [NQ-1 installation analysis](PKG-Q-NATIVE-DECISIONS-2026-12-14.md) proceeds independently. This register records the owner's decisions after the static plan. It supersedes conflicting PKG-1 proposals in the local planning reports.
 
 | ID | Decision |
 |---|---|

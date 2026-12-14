@@ -1,6 +1,6 @@
 # Native qualification decisions · 14 December 2026
 
-**B1 protected provider storage selected. B3.1 remains open.** Independent review gave a conditional go for synthetic PS-1. D-NQ-56 authorizes [PS-2 design only](PS-2-ARCH-01.md). NQ-2/3 integration remains on hold. AUTH-NQ-A–H remain closed. [Agent assignments](NQ-1-PS-1-HANDOFFS.md)
+**B1 protected provider storage selected. B3.1 remains open.** Independent review gave a conditional go for synthetic PS-1. PS-2-ARCH-01 completed. D-NQ-57–66 authorize the [feasibility comparison](PS-2-FEASIBILITY-01.md) only. NQ-2/3 integration remains on hold. AUTH-NQ-A–H remain closed. [Agent assignments](NQ-1-PS-1-HANDOFFS.md)
 
 [Verified merge checkpoint](CURRENT-STATUS-2026-12-14-PKG-Q-MERGE.md) · [External references](EXTERNAL-REPOSITORIES-ADOPTION-MAP.md)
 
@@ -123,6 +123,23 @@ The following decisions supersede the analysis-only limit for PS-1. B1 here name
 The operator authorized Codex to design the privileged acquisition helper in parallel with Claude A's synthetic PS-1. [Assignment and deliverables](PS-2-ARCH-01.md). No PS-2 or PS-3 implementation, bootstrap, elevation, downloads or native activity. The future PS-2 implementation review belongs to a different session.
 
 The independent B1 architecture review at frozen product revision `81d924f` supports synthetic PS-1 conditionally. Its §5 proposes evidence for trusted origin, equal present states with different histories, issuer refusal, exact inventory, concurrency and evidence compatibility. These are review cases, not measured results. A separate PS-1 delta review and independent proof of creation and lifecycle continuity remain required under D-NQ-55.
+
+## D-NQ-57–66 · Operator decisions on PS-2-ARCH-01 · 14 December 2026
+
+| Decision | Approved direction and limits |
+|---|---|
+| D-NQ-57 · PS2-D01 | Preserve U1–U3. Compare live verifier and final E4 enforcement with existing Trust Broker capabilities before selecting B1 or B2. |
+| D-NQ-58 · PS2-D02 | Design for an independently authenticated per-machine installer and issuer authority outside the package. Developer bootstrap remains undecided. |
+| D-NQ-59 · PS2-D03 | Compare local, TPM 2.0 and external freshness options. No mandatory online service or TPM requirement approved. Refuse admission if continuity is unknown. |
+| D-NQ-60 · PS2-D04 | Design minimum is one fixed acquisition, one policy-selected Claude Windows x64 release on local NTFS, separate PL/EN confirmation before acquisition. |
+| D-NQ-61 · PS2-D05 | Require pinned OpenPGP, SHA-256 and publisher-bound Authenticode together. Dependencies and rotation require separate review. |
+| D-NQ-62 · PS2-D06 | Trusted ownership and protection from creation. Protected staging and publication semantics require later proof. |
+| D-NQ-63 · PS2-D07 | Align the versioned receipt outside package inventory with authoritative state, exact identities, PK-1 and fresh PK-3 qualification. PS-1 compatibility remains unverified. |
+| D-NQ-64 · PS2-D08 | Separate acquisition, state commit, qualification and activation. Coordinate lifecycle transitions and retain all versions if references are incomplete. |
+| D-NQ-65 · PS2-D09 | Keep OD-LEG-01–03 open for separate personal and commercial assessment. OD-LEG-04 deferred to NQ-8. |
+| D-NQ-66 · PS2-D10 | Authorize [PS-2-FEASIBILITY-01](PS-2-FEASIBILITY-01.md) for Codex A as the final static comparison before selection. Implementation requires a new decision and a separate independent reviewer. |
+
+No PS-2/3 implementation, purchases, native probes or execution authorized. B3.1 and the D-NQ-55 evidence requirements remain open.
 
 ## Delivery sequence
 
