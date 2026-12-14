@@ -1,6 +1,6 @@
 # Native qualification decisions · 14 December 2026
 
-**NQ-1 acceptance is blocked. The owner approved D-NQ-30–37 for NQ-1-FIX-02 and parallel TEST-INFRA-01 planning.** The owner approved D-NQ-01–10 and D-NQ-12–20 with the conditions below. D-NQ-11 is deferred to NQ-8. Implementation authority covers NQ-1 through NQ-4 with synthetic validation only. All AUTH-NQ-A–F remain closed.
+**NQ-1 acceptance is blocked. The owner approved D-NQ-30–37 for NQ-1-FIX-02 and parallel TEST-INFRA-01 planning, followed by separate PKG-1 authorization.** The owner approved D-NQ-01–10 and D-NQ-12–20 with the conditions below. D-NQ-11 is deferred to NQ-8. Implementation authority covers NQ-1 through NQ-4 with synthetic validation only. All AUTH-NQ-A–F remain closed.
 
 [Verified merge checkpoint](CURRENT-STATUS-2026-12-14-PKG-Q-MERGE.md) · [External references](EXTERNAL-REPOSITORIES-ADOPTION-MAP.md)
 
@@ -77,7 +77,7 @@ Codex reviewed local candidate `dcafbee9613e7bdbc6f0f674f6e72602d5759132`. All 2
 ### Parallel assignments
 
 - **Claude A** owns candidate changes, tests and FIX-02 evidence. The 36 earlier failures included 35 missing fixture cases and one collector-specific W6 test. The independent run excluding W6 yielded 2 passes and 34 access refusals. Cause unresolved.
-- **Claude B** owns TEST-INFRA-01-PLAN only. Read committed sources at the pinned revision and historical reports. No builds, tests, configuration changes or shared fixture writes. Use separate report paths.
+- **Claude B** completed static planning and may implement [TEST-INFRA-PKG-1](TEST-INFRA-01-DECISIONS.md) in a dedicated worktree. Lightweight synthetic runner tests only. Claude A owns recovery diagnostics.
 - **Codex** waits for FIX-02. Infrastructure planning does not gate the review. No FULL, publication or native execution is authorized by these decisions.
 
 ## Delivery sequence
