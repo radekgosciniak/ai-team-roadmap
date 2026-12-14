@@ -141,6 +141,10 @@ The independent B1 architecture review at frozen product revision `81d924f` supp
 
 No PS-2/3 implementation, purchases, native probes or execution authorized. B3.1 and the D-NQ-55 evidence requirements remain open.
 
+## 14 December · PS-1 candidate awaiting independent review
+
+Local FIX-03 at `4630440` on `81d924f` is ready for [independent delta review](PS-1-FIX-03-DELTA-REVIEW.md). Submitted NQ-1 FAST 56/56. INTEGRATION 801 passed, 32 failed, 6 ignored. Failure names match FIX-02. No new standalone 36-case recovery run or FULL. Production refuses all installations. Review must explicitly resolve the §5 final-decision timing gap in fix03_08. No deferral accepted by this checkpoint. B3.1 remains open.
+
 ## Delivery sequence
 
 1. **NQ-1** binds the disclosed session to native consent and isolated child environments. Review launch invariants and the delta independently.
