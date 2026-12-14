@@ -1,6 +1,6 @@
 # Native qualification decisions · 14 December 2026
 
-**B3.1 is the only remaining NQ-1 implementation blocker. D-NQ-38–45 authorize architecture analysis. No installation design has been selected.** The owner approved D-NQ-01–10 and D-NQ-12–20 with the conditions below. D-NQ-11 is deferred to NQ-8. Implementation authority covers NQ-1 through NQ-4 with synthetic validation only. All AUTH-NQ-A–F remain closed.
+**B1 protected provider storage selected. B3.1 remains open.** D-NQ-46–55 authorize synthetic PS-1 and a parallel static architecture review. NQ-2/3 integration remains on hold. AUTH-NQ-A–H remain closed. [Agent assignments](NQ-1-PS-1-HANDOFFS.md)
 
 [Verified merge checkpoint](CURRENT-STATUS-2026-12-14-PKG-Q-MERGE.md) · [External references](EXTERNAL-REPOSITORIES-ADOPTION-MAP.md)
 
@@ -101,6 +101,23 @@ Compare a verified machine-wide installation, a Command Center managed copy, an 
 
 No FIX-03 implementation, installer, permission changes, account provisioning, provider execution or native tests are authorized by this decision. The separate [TEST-INFRA-PKG-1](TEST-INFRA-01-DECISIONS.md) review found three blockers. D-TI-26–34 authorize FIX-01 independently of NQ-1.
 
+## B1 decision · D-NQ-46–55
+
+The following decisions supersede the analysis-only limit for PS-1. B1 here names the storage architecture. The prior IPC finding B1 remains closed in synthetic scope.
+
+| Decision | Approved scope |
+|---|---|
+| D-NQ-46 · OD-ARCH-01/02 | Select B1 with unchanged U1–U3. A fixed-operation elevated helper is planned for acquisition, update and removal. Normal operation stays unprivileged. |
+| D-NQ-47 · OD-ARCH-03/04 | Require per-machine Command Center before Functional MVP. Defer developer bootstrap and explicit residual-risk review until before NQ-7. |
+| D-NQ-48 · OD-ARCH-05 | Reserve `C:\Program Files\CommandCenterProviders\<provider>\<version>-<id>\`. The trusted creator must protect the tree from creation and record file and directory identities in protected provenance. |
+| D-NQ-49 · OD-ARCH-06/07 | Target OpenPGP manifest verification, SHA-256 and Authenticode for Claude. Review dependencies separately. No fallback approved. Defer Codex specifics to NQ-8. |
+| D-NQ-50 · OD-ARCH-08/09 | Disable vendor self-updates and verify effectiveness before reliance. Bind policy changes to evidence. Adapt PK-1 for store layouts. Under PK-3 every acquisition needs fresh qualification. User installations stay untouched and ineligible. |
+| D-NQ-51 · OD-ARCH-10 | PS-3 retention covers active, previous and all versions referenced by unexpired records. No removal authorized now. |
+| D-NQ-52 · OD-ARCH-11/12 | Defer alternatives beyond MVP. If B1 proves infeasible, reconsider B2 broker before any weakening of U1–U3. |
+| D-NQ-53 · OD-LEG-05 | Never bundle or redistribute vendor binaries. OD-LEG-01–04 remain open. Assess personal local CLI use and commercial integration separately. No approval of subscription routing or credential handling. |
+| D-NQ-54 | Claude A may implement PS-1 / FIX-03 locally with synthetic validation only. Preserve D-NQ-40/41. No PS-2, elevation, ACL changes, actual store, downloads, provider runs, FULL or product publication. |
+| D-NQ-55 | Codex independently reviews B1 statically against the frozen baseline. A separate delta review must assess PS-1. B3.1 also requires independent evidence for trusted creation and lifecycle continuity. D-NQ-45 still applies. |
+
 ## Delivery sequence
 
 1. **NQ-1** binds the disclosed session to native consent and isolated child environments. Review launch invariants and the delta independently.
@@ -118,5 +135,7 @@ No FIX-03 implementation, installer, permission changes, account provisioning, p
 | AUTH-NQ-D | Native Codex qualification including MXC |
 | AUTH-NQ-E | First real Codex task |
 | AUTH-NQ-F | Write-capable execution and real-agent E2E |
+| AUTH-NQ-G | Store creation and first Claude acquisition |
+| AUTH-NQ-H | Bounded native probes V-1 through V-4 |
 
 Functional MVP acceptance remains outstanding.
