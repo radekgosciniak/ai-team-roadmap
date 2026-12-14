@@ -1,6 +1,6 @@
 # Native qualification decisions · 14 December 2026
 
-**NQ-1 acceptance is blocked. The owner approved D-NQ-21–29 for NQ-1-FIX-01.** The owner approved D-NQ-01–10 and D-NQ-12–20 with the conditions below. D-NQ-11 is deferred to NQ-8. Implementation authority covers NQ-1 through NQ-4 with synthetic validation only. All AUTH-NQ-A–F remain closed.
+**NQ-1 acceptance is blocked. The owner approved D-NQ-30–37 for NQ-1-FIX-02 and parallel TEST-INFRA-01 planning.** The owner approved D-NQ-01–10 and D-NQ-12–20 with the conditions below. D-NQ-11 is deferred to NQ-8. Implementation authority covers NQ-1 through NQ-4 with synthetic validation only. All AUTH-NQ-A–F remain closed.
 
 [Verified merge checkpoint](CURRENT-STATUS-2026-12-14-PKG-Q-MERGE.md) · [External references](EXTERNAL-REPOSITORIES-ADOPTION-MAP.md)
 
@@ -58,6 +58,27 @@ Independent review of local candidate `f861b7a883394f503e146cee0e39567a376d8fe3`
 | NQ-NB-05 | Explain repeated calls and retries in the operator disclosure. |
 
 Before AUTH-NQ-A, assess account licensing and isolated profile options. D-NQ-04 remains in force. No provisioning, login or native execution is authorized.
+
+## FIX-01 review and owner decisions · 14 December 2026
+
+Codex reviewed local candidate `dcafbee9613e7bdbc6f0f674f6e72602d5759132`. All 23 evidence hashes and patch bodies verified. Git ownership limited independent verification of worktree cleanliness. B3 and B4 block acceptance.
+
+| ID | Approved decision |
+|---|---|
+| D-NQ-30 | Close B1 and B2 for synthetic scope. Native Tauri dispatch and actual account provisioning remain unverified. |
+| D-NQ-31 | Ratify the four mechanical env_evidence None initializers in qualification_test_fixture.rs and tc5, tc6 and tc7 tests. This grants no current eligibility exception. |
+| D-NQ-32 | Permit targeted changes to fixtures and expectations that accept missing current environment evidence. Document each change and retain unrelated assertions. |
+| D-NQ-33 | At approval and admission require the provider's approved environment keys and both measured stage digests for the current contract, even if a record omits the keys. |
+| D-NQ-34 | Preserve historical decoding and MAC verification independently of current eligibility. |
+| D-NQ-35 | E4/NQ-1 owns package membership continuity through child creation, including retries. Assess feasibility and implement the minimal supported correction. Refuse when protection is unavailable. A fundamental redesign requires an owner decision. |
+| D-NQ-36 | Authorize bounded synthetic recovery diagnostics with fresh short fixture roots. If failures persist compare with f861b7a under equivalent conditions. Keep the RT13 collector case separate. |
+| D-NQ-37 | One NQ-1-FIX-02 package followed by independent review of B3, B4, recovery evidence and direct regressions. Hold NQ-2 and NQ-3 integration until acceptance. |
+
+### Parallel assignments
+
+- **Claude A** owns candidate changes, tests and FIX-02 evidence. The 36 earlier failures included 35 missing fixture cases and one collector-specific W6 test. The independent run excluding W6 yielded 2 passes and 34 access refusals. Cause unresolved.
+- **Claude B** owns TEST-INFRA-01-PLAN only. Read committed sources at the pinned revision and historical reports. No builds, tests, configuration changes or shared fixture writes. Use separate report paths.
+- **Codex** waits for FIX-02. Infrastructure planning does not gate the review. No FULL, publication or native execution is authorized by these decisions.
 
 ## Delivery sequence
 
