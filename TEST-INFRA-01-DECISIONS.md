@@ -1,6 +1,6 @@
 # TEST-INFRA-01 • Approved decisions for PKG-1
 
-**PKG-1 is implemented locally at eecfdbd. Independent review is pending.** [NQ-1 installation analysis](PKG-Q-NATIVE-DECISIONS-2026-12-14.md) proceeds independently. This register records the owner's decisions after the static plan. It supersedes conflicting PKG-1 proposals in the local planning reports.
+**PKG-1 is blocked after independent review of eecfdbd. The owner approved TEST-INFRA-PKG-1-FIX-01. Publication and product-suite use remain on hold.** [NQ-1 installation analysis](PKG-Q-NATIVE-DECISIONS-2026-12-14.md) proceeds independently. This register records the owner's decisions after the static plan. It supersedes conflicting PKG-1 proposals in the local planning reports.
 
 | ID | Decision |
 |---|---|
@@ -23,6 +23,28 @@
 3. Launch only approved commands. Preserve exit codes, stdout and stderr. Record sanitized command metadata, an environment fingerprint and SHA256SUMS in the existing ignored evidence area.
 4. Verify isolation, failure propagation, path budgets, read-only checks and lock contention using lightweight synthetic cases. Exercise FULL refusal and lock logic without starting FULL.
 5. Produce a local review handoff. No publication, merge, CI, application changes or provider execution. [Reference map](EXTERNAL-REPOSITORIES-ADOPTION-MAP.md) informs diagnostic categories and evidence ordering.
+
+## Independent review and approved corrections
+
+Codex reproduced three defects on `eecfdbd502596be73d4f052dc0758740329fff81`. All 36 evidence hashes and the result checksum matched. The independent self-test run returned 38 passes and two environment-dependent failures involving CIM access and Git repository identity. Track these separately from the three blockers. No product suites ran.
+
+| ID | Owner decision |
+|---|---|
+| D-TI-26 | Claude B owns one local correction package for B1–B3. Limit execution to isolated, lightweight synthetic validation. |
+| D-TI-27 | Keep the child process outcome, runner outcome and evidence completeness independent. Preserve a completed child result on every later error path. |
+| D-TI-28 | Check required artifacts and stream completion for the actual outcome. Matching checksums alone cannot establish completeness. |
+| D-TI-29 | Generate internal session identifiers. Check sensitive structured metadata before any persistence. Reject unsafe labels without echoing them. Surface publication blocks in the CLI. |
+| D-TI-30 | Read-only checks must avoid runner-owned changes. Document incidental operating-system cache behavior separately. |
+| D-TI-31 | Per-user exclusion is conditionally acceptable only while FULL stays disabled. Require host-wide exclusion and explicit authorization before activation. |
+| D-TI-32 | Review a profile isolation design before ordinary use with profile-sensitive product suites. Redirected profile paths alone do not guarantee filesystem isolation. |
+| D-TI-33 | Defer retention and formal evidence schemas to later decisions. Keep existing evidence and fixtures intact. |
+| D-TI-34 | Codex independently reviews B1–B3 and direct regressions after FIX-01. No automatic publication or adoption. |
+
+### Required synthetic evidence
+
+- **B1.** A completed child exits with 7. A subsequent owner-record write fails. The process record retains 7 and captured logs. The runner reports a separate error and exits nonzero. Verify any resulting checksums independently of completeness.
+- **B2.** Check both log destinations before launch. Handle failures during writes and finalization. Retain available bytes and any observed process result. Failed capture means incomplete evidence and a nonzero runner outcome. A successful child with empty output must remain distinguishable from a missing stream.
+- **B3.** A harmless canary in a valid session label must never reach owner metadata, structured evidence, diagnostics or command summaries. Check early failure paths and serialized representations using synthetic inputs only.
 
 ## Deferred decisions
 

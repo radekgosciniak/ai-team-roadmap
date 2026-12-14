@@ -99,7 +99,7 @@ Codex reviewed local candidate `81d924fe6cb193a1601c530d5abc3948ed2ebac5`. All 1
 
 Compare a verified machine-wide installation, a Command Center managed copy, an official standalone distribution if available, an isolated environment and a fifth approach grounded in the [reference map](EXTERNAL-REPOSITORIES-ADOPTION-MAP.md). Separate evidence about source authenticity from protection through each launch and retry. A new copy requires its own installation identity and qualification. Report unproven assumptions and the smallest viable route to a first Claude task.
 
-No FIX-03 implementation, installer, permission changes, account provisioning, provider execution or native tests are authorized by this decision. The independent [TEST-INFRA-PKG-1](TEST-INFRA-01-DECISIONS.md) review is pending.
+No FIX-03 implementation, installer, permission changes, account provisioning, provider execution or native tests are authorized by this decision. The separate [TEST-INFRA-PKG-1](TEST-INFRA-01-DECISIONS.md) review found three blockers. D-TI-26–34 authorize FIX-01 independently of NQ-1.
 
 ## Delivery sequence
 
