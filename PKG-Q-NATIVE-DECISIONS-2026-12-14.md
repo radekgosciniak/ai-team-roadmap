@@ -1,6 +1,6 @@
 # Native qualification decisions · 14 December 2026
 
-**B1 protected provider storage selected. B3.1 remains open.** D-NQ-46–55 authorize synthetic PS-1 and a parallel static architecture review. NQ-2/3 integration remains on hold. AUTH-NQ-A–H remain closed. [Agent assignments](NQ-1-PS-1-HANDOFFS.md)
+**B1 protected provider storage selected. B3.1 remains open.** Independent review gave a conditional go for synthetic PS-1. D-NQ-56 authorizes [PS-2 design only](PS-2-ARCH-01.md). NQ-2/3 integration remains on hold. AUTH-NQ-A–H remain closed. [Agent assignments](NQ-1-PS-1-HANDOFFS.md)
 
 [Verified merge checkpoint](CURRENT-STATUS-2026-12-14-PKG-Q-MERGE.md) · [External references](EXTERNAL-REPOSITORIES-ADOPTION-MAP.md)
 
@@ -117,6 +117,12 @@ The following decisions supersede the analysis-only limit for PS-1. B1 here name
 | D-NQ-53 · OD-LEG-05 | Never bundle or redistribute vendor binaries. OD-LEG-01–04 remain open. Assess personal local CLI use and commercial integration separately. No approval of subscription routing or credential handling. |
 | D-NQ-54 | Claude A may implement PS-1 / FIX-03 locally with synthetic validation only. Preserve D-NQ-40/41. No PS-2, elevation, ACL changes, actual store, downloads, provider runs, FULL or product publication. |
 | D-NQ-55 | Codex independently reviews B1 statically against the frozen baseline. A separate delta review must assess PS-1. B3.1 also requires independent evidence for trusted creation and lifecycle continuity. D-NQ-45 still applies. |
+
+## D-NQ-56 · PS-2-ARCH-01
+
+The operator authorized Codex to design the privileged acquisition helper in parallel with Claude A's synthetic PS-1. [Assignment and deliverables](PS-2-ARCH-01.md). No PS-2 or PS-3 implementation, bootstrap, elevation, downloads or native activity. The future PS-2 implementation review belongs to a different session.
+
+The independent B1 architecture review at frozen product revision `81d924f` supports synthetic PS-1 conditionally. Its §5 proposes evidence for trusted origin, equal present states with different histories, issuer refusal, exact inventory, concurrency and evidence compatibility. These are review cases, not measured results. A separate PS-1 delta review and independent proof of creation and lifecycle continuity remain required under D-NQ-55.
 
 ## Delivery sequence
 
