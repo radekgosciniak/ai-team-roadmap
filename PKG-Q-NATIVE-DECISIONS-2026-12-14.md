@@ -1,6 +1,6 @@
-# Native qualification decisions · 14 December 2026
+# Native qualification decisions · 14–15 December 2026
 
-**B1 protected provider storage selected. B3.1 remains open.** Independent review gave a conditional go for synthetic PS-1. PS-2-ARCH-01 completed. D-NQ-57–66 authorize the [feasibility comparison](PS-2-FEASIBILITY-01.md) only. NQ-2/3 integration remains on hold. AUTH-NQ-A–H remain closed. [Agent assignments](NQ-1-PS-1-HANDOFFS.md)
+**15 December · PS-1 blocked at 4630440.** B1 acquisition and B2 launch enforcement selected, TPM conditional. [Claude A · FIX-04](PS-1-FIX-04.md) and [Codex A · E4 design](TB-E4-ARCH-01.md) are prepared. B3.1 remains open. NQ-2/3 integration on hold. AUTH-NQ-A–H closed.
 
 [Verified merge checkpoint](CURRENT-STATUS-2026-12-14-PKG-Q-MERGE.md) · [External references](EXTERNAL-REPOSITORIES-ADOPTION-MAP.md)
 
@@ -144,6 +144,24 @@ No PS-2/3 implementation, purchases, native probes or execution authorized. B3.1
 ## 14 December · PS-1 candidate awaiting independent review
 
 Local FIX-03 at `4630440` on `81d924f` is ready for [independent delta review](PS-1-FIX-03-DELTA-REVIEW.md). Submitted NQ-1 FAST 56/56. INTEGRATION 801 passed, 32 failed, 6 ignored. Failure names match FIX-02. No new standalone 36-case recovery run or FULL. Production refuses all installations. Review must explicitly resolve the §5 final-decision timing gap in fix03_08. No deferral accepted by this checkpoint. B3.1 remains open.
+
+## 15 December 2026 · D-NQ-67–75
+
+The FIX-03 independent review accepted cases 1, 2, 3 and 6 within synthetic scope. Cases 4 and 5 failed. Recovery clarification: the reviewer counted 36 passes inside the supplied INTEGRATION run. W6 failed separately. No fresh standalone recovery run. The review reused existing test evidence.
+
+| Decision | Operator-approved scope |
+|---|---|
+| D-NQ-67 | Select B1 trusted acquisition and B2 final launch enforcement as the local design direction. TPM 2.0 continuity remains conditional on feasibility. |
+| D-NQ-68 | Base B2 on the existing Trust Broker. Its current custody-only mode does not enforce E4. |
+| D-NQ-69 | Opening Command Center must remain possible without TPM. The proposed local launch profile requires independently verified continuity. Unknown continuity means refusal. No hardware requirement finalized. |
+| D-NQ-70 | Keep B2 with an independent external registry as fallback for continuity only. No service deployment or automatic fallback authorized. |
+| D-NQ-71 | Preserve U1–U3. Neither TPM nor an external registry substitutes for trustworthy E4 enforcement. |
+| D-NQ-72 | Authorize [PS-1 / NQ-1-FIX-04](PS-1-FIX-04.md) locally and synthetically for image binding, duplicate identities and ordered revocation versus creation only. |
+| D-NQ-73 | Permit the specific conflicting success expectation in fix03_08 to be replaced with pre-creation refusal and zero additional creation calls. Preserve unrelated assertions, successful controls and receipt protection. |
+| D-NQ-74 | Preserve exact command exit codes and raw logs privately for subsequent runs. Supply hashes and sanitized review evidence. Record missing historical evidence without reconstruction. |
+| D-NQ-75 | Authorize [TB-E4-ARCH-01](TB-E4-ARCH-01.md) as a static design of the minimum broker extension. No broker code, installation, service changes, native probes or TPM operations. |
+
+Independent delta review still required. No PS-2/3 implementation, production trust, provider execution, product publication or merge is authorized.
 
 ## Delivery sequence
 
