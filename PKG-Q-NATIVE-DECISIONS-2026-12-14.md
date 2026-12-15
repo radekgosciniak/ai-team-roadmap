@@ -1,6 +1,6 @@
 # Native qualification decisions · 14–15 December 2026
 
-**15 December · E4 and PS-1 remain under review.** [PS-1 FIX-04](PS-1-FIX-04-DELTA-REVIEW.md) passed image binding, alias checks and synthetic creation ordering. Evidence of a genuine permitted retry remains outstanding. [E4 FIX-02](TB-E4-SYN-01-FIX-02.md) authorized after review of ef7a446. B3.1 remains open. NQ-2/3 integration on hold. AUTH-NQ-A–H closed.
+**15 December · PS-1 accepted for its original synthetic scope at e0577a7.** Production retry policy remains a separate gap. E4 FIX-02 requires corrections. [Assignments](AI-TEAM-2026-12-15-BATCH-02.md). B3.1 remains open. NQ-2/3 integration on hold. AUTH-NQ-A–H closed.
 
 [Verified merge checkpoint](CURRENT-STATUS-2026-12-14-PKG-Q-MERGE.md) · [External references](EXTERNAL-REPOSITORIES-ADOPTION-MAP.md)
 
@@ -217,6 +217,28 @@ Claude B's independent review of Claude C's ef7a446 confirmed the original gener
 | API failure with uncertain effect, ambiguous process state, provider nonzero exit, malformed output, loss of integrity or continuity, or any unlisted cause | No retry |
 
 Count entry to a creation API separately from successful process creation. Failure alone never proves transience or absence of a process. A prior permit never survives consumption. A fresh permit requires its own eligible outcome. Compare PS-1 FIX-05 evidence against this target and distinguish existing product behavior from target policy. Report any mismatch separately. No production edits authorized here.
+
+## 15 December 2026 · D-NQ-100–114
+
+| Decision | Approved scope |
+|---|---|
+| D-NQ-100 | Accept PS-1 at e0577a7 for its original synthetic scope, including the actual retry-loop evidence. No native qualification or production enforcement claim. |
+| D-NQ-101 | Close the PS-1 FIX-01–05 series. Retain the independent review and its evidence limitations. |
+| D-NQ-102 | Separate NQ-RETRY-01 for D-NQ-94–96. [Codex B](AI-TEAM-2026-12-15-BATCH-02.md#codex-b) may design the contract only. |
+| D-NQ-103 | Future evidence must preserve each attempt's observations, including an earlier observation when a later attempt is refused. |
+| D-NQ-104 | [Claude A](AI-TEAM-2026-12-15-BATCH-02.md#claude-a) may prepare publication locally after scope and privacy checks. Push, PR and merge require separate decisions. |
+| D-NQ-105 | Authorize [Claude C](AI-TEAM-2026-12-15-BATCH-02.md#claude-c) to correct the isolated synthetic E4 model at 36b0f12. |
+| D-NQ-106 | Derive recovery obligations from observed continuity independently of the first named refusal or closure cause. |
+| D-NQ-107 | An uncertain creation outcome requires explicit ProcessUnknown resolution. Do not infer process absence or permit another start. |
+| D-NQ-108 | Reset the attempt budget only for a valid new session with fresh consent and resolved recovery. Keep cumulative creation entries across sessions. |
+| D-NQ-109 | Refusal invalidates the one-use permit. |
+| D-NQ-110 | Trace validation must require exactly one termination for an outstanding job on closure. Preserve legitimate event order variants. |
+| D-NQ-111 | The retry unit is an individual process-creating measurement. Map steps to measurements explicitly at integration. Preliminary version remains single-shot. |
+| D-NQ-112 | Correct B-3 and B-4 documentation findings in a versioned correction. Distinguish proven behavior from inference. |
+| D-NQ-113 | Accept X4, X8, N3, N4, N10 and N11 as equivalent and X1 and X7 as outside the expressible FIX-02 model. Revisit if assumptions change. |
+| D-NQ-114 | Require independent E4 delta review before further expansion. No automatic release or integration. |
+
+The approved local profile still requires evidence for trusted creation and cross-process lifecycle protection. No change to AUTH-NQ-A–H.
 
 ## Delivery sequence
 

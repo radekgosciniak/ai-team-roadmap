@@ -1,6 +1,6 @@
 # TEST-INFRA-01 • Approved decisions for PKG-1
 
-**15 December · FIX-03 blocked at 8a9d0f7.** Codex A measured 145/147 with CIM and Git ownership failures. Claude C measured 147/147 on another host. Both reported remaining issues. [Claude B · FIX-04](TEST-INFRA-PKG-1-FIX-04.md) authorized. Publication and adoption blocked. FULL disabled.
+**15 December · FIX-04 blocked at 49060d2.** Independent review passed the bounded D-TI-60 interpretation. Additional faults A–C require [FIX-05](AI-TEAM-2026-12-15-BATCH-02.md#claude-b). [PKG-2 planning](AI-TEAM-2026-12-15-BATCH-02.md#codex-a) is static only. Publication, adoption and FULL remain blocked.
 
 | ID | Decision |
 |---|---|
@@ -78,6 +78,20 @@ Approved wording for check
 | D-TI-60 | Extend D-TI-50 only to explicitly enumerated fixed control values at their defined positions and exact constant filenames. On collision require explicit safe diagnostics and blocked publication. Exclude dynamic data and arbitrary composite strings. |
 | D-TI-61 | Include every late write, marker and diagnostic in the privacy decision. Never claim clean publication on unknown state. |
 | D-TI-62 | Preserve all 147 existing tests and assertions. Add negative controls and independent verification, then require a separate delta review. |
+
+## 15 December 2026 · D-TI-63–69
+
+| Decision | Approved scope |
+|---|---|
+| D-TI-63 | Authorize the bounded PKG-1 FIX-05 correction at 49060d2. Synthetic Node only. |
+| D-TI-64 | Cover all remaining contradictory records in the FIX-04 independent review, including correctly regenerated manifests. |
+| D-TI-65 | Compute SHA-256 from the original bytes during capture for each stream independently. |
+| D-TI-66 | Before manifest commitment compare the actual log bytes with the captured digests. Refuse equal-length substitutions. |
+| D-TI-67 | Reconcile ambiguous rename plus transient manifest ENOENT independently of marker availability. Preserve child outcome and distinguish uncertainty from confirmed loss. |
+| D-TI-68 | Preserve all 189 existing tests and assertions. Keep D-TI-60 limited to enumerated roles, including the accepted exact guard filename values. |
+| D-TI-69 | Extend fault combinations and require independent delta review before any publication or adoption decision. |
+
+Static PKG-2 scoping is approved. No PKG-2 implementation, schema release or other deferred decision is implied.
 
 ## Deferred decisions
 
