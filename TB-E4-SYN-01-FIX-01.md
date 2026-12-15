@@ -1,0 +1,16 @@
+# Claude C · TB-E4-SYN-01-FIX-01
+
+Implement [D-NQ-84–91](PKG-Q-NATIVE-DECISIONS-2026-12-14.md) in the existing AI-Development-Team-tb-e4-syn01 worktree on feat/tb-e4-syn-01 at 94b7f29d1a024461e4599cae477405ba3f50faf1. Verify the base and preserve existing untracked private logs. Stop on unrelated edits. Local commits only. Scope limited to trust-broker/tests/e4_syn_model and this package's reports and evidence. No production changes, dependencies, Cargo changes or next increment.
+
+Read TB-E4-ARCH-01 and TB-E4-SYN-01-INDEPENDENT-REVIEW-CODEX.md under the main checkout reports/TRUSTED-CLI, plus the candidate RESULT and handoff. Verify review SHA-256 2f21f134fe2e99641e0b5042a1033759ffbd6c06f9d2be1be6c09669f12296b9. Consult [pinned sources](EXTERNAL-REPOSITORIES-ADOPTION-MAP.md) and document ECC and Agenting OS adaptations and limits.
+
+- Bind consent to the generation across steps and retries. Test pending then commit between measurements. One earlier creation remains one. Require a new session after change. Reject an unpaired commit.
+- Separate approved and current context. Implement the 15-case grid of consent, account, selected image, duplicate identity and environment changes after measurement, after reservation and after creation. Before creation require zero new calls. After creation require zero resumes and one job termination. Check persistent refusal.
+- For observed Unknown or Divergent continuity after resume, stop the job and reject completion and later attempts even after Matching returns. Cover initial attempt and permitted retry. Check exclusion acquisition before the resume decision and release order, including refusal. Preserve independent counters.
+- Correct only conflicting retry expectations in t03/t08/t13. Map old and new assertions. Use a policy-approved A step for positive retry, deny preliminary version retry, test A and B after API error, preserve budget and all unrelated controls.
+- Show behavioral RED/GREEN against the frozen candidate with disposable copies. Kill the original nine mutants and three surviving mutations from review §6 (missing Revoked event, extra early ExclusionReleased on later attempt, retry_permit checked only for PreVersion). Keep mutation work off the candidate. Run only offline isolated e4_syn_model FAST with a separate target directory. No real IPC, child launch by the model or product tests.
+- Capture every counter line including test-prefixed lines. Reconcile all 58 historical lines against the full log and explain differences in the new run. Separate manifests per D-NQ-90, including a reproducible tracked-only check for the original evidence. Preserve originals, never stage private files. Record exit codes, hashes and diff.
+
+No edits to other worktrees, Git configuration, ACLs or roadmap. No elevation, real services, providers, credentials, native app, TPM, Stage C, MXC, FULL, push, PR or merge. Keep raw logs, paths and personal data private. Report in Polish. Record exact limitations and stop after reporting.
+
+Deliver local TB-E4-SYN-01-FIX-01-RESULT.md, checksum, REVIEW-HANDOFF and evidence in the E4 worktree reports/TRUSTED-CLI. Stop at READY FOR INDEPENDENT TB-E4-SYN-01-FIX-01 DELTA REVIEW or a concrete blocker.

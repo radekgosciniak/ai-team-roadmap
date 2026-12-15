@@ -1,6 +1,6 @@
 # TEST-INFRA-01 • Approved decisions for PKG-1
 
-**15 December · FIX-02 blocked at 9a66879.** Codex B reproduced all 10 FIX-02 and five FIX-01 corrections and passed the 25-row matrix. The independent suite passed 102/104 with CIM and Git ownership failures. Additional fault cases keep adoption and publication blocked. [Claude B · FIX-03](TEST-INFRA-PKG-1-FIX-03.md) prepared. FULL disabled.
+**15 December · [FIX-03 independent review](TEST-INFRA-PKG-1-FIX-03-REVIEW.md) pending at 8a9d0f7.** Claude B reports 147/147 synthetic tests. D-TI-50 has not been extended to control values or filenames. Review the outstanding cross-checks in RESULT §11. Publication and adoption blocked. FULL disabled.
 
 | ID | Decision |
 |---|---|

@@ -1,6 +1,6 @@
 # Native qualification decisions · 14–15 December 2026
 
-**15 December · PS-1 blocked at 4630440.** B1 acquisition and B2 launch enforcement selected, TPM conditional. [Claude A · FIX-04](PS-1-FIX-04.md) handed off. [E4 design](TB-E4-ARCH-01.md) completed. [Codex A · synthetic model](TB-E4-SYN-01.md) prepared. B3.1 remains open. NQ-2/3 integration on hold. AUTH-NQ-A–H closed.
+**15 December · [PS-1 FIX-04](PS-1-FIX-04-DELTA-REVIEW.md) awaits independent review.** Claude C implemented the E4 model after the original session could not create the worktree. Independent review blocked 94b7f29. [E4 synthetic corrections](TB-E4-SYN-01-FIX-01.md) authorized. B3.1 remains open. NQ-2/3 integration on hold. AUTH-NQ-A–H closed.
 
 [Verified merge checkpoint](CURRENT-STATUS-2026-12-14-PKG-Q-MERGE.md) · [External references](EXTERNAL-REPOSITORIES-ADOPTION-MAP.md)
 
@@ -177,6 +177,21 @@ Independent delta review still required. No PS-2/3 implementation, production tr
 | D-NQ-83 | Require independent review by a different session from the model author. Review PS-1 separately. No automatic adoption or native authorization. |
 
 U2 isolation and exclusion during service failure remain unproven. D-NQ-75's design phase is complete. D-NQ-82 is limited to the first synthetic increment in §6.
+
+## 15 December 2026 · D-NQ-84–91
+
+| Decision | Operator-approved scope |
+|---|---|
+| D-NQ-84 | Claude C may implement [TB-E4-SYN-01-FIX-01](TB-E4-SYN-01-FIX-01.md) in the existing isolated model only. |
+| D-NQ-85 | Bind the store generation to consent for the whole session. A generation change requires fresh consent in a new session. |
+| D-NQ-86 | Check current PS-1 data against approved context at both creation and resume. |
+| D-NQ-87 | Observed unknown or divergent continuity after resume stops the job, prevents successful settlement and closes the session permanently. |
+| D-NQ-88 | Acquire exclusion before the resume decision and preserve it through resume or safe refusal. Assert the event order. |
+| D-NQ-89 | Retry only authorized steps with trusted retryable outcomes. Preliminary version is single-shot. Adapt t03, t08 and t13 accordingly, preserving budget, negative coverage and historical mapping. |
+| D-NQ-90 | Separate the tracked manifest of shareable artifacts from private local evidence and its untracked manifest. No publication authorized. |
+| D-NQ-91 | Require independent delta review before considering the next model increment. No changes to the service, native execution or broader integration. |
+
+PS-1 FIX-04 at 4190c6f is a separate candidate. Submitted FAST fix03 + fix04 16/16, INTEGRATION 806/32/6. The open cross-process obligations remain outside the single-process model.
 
 ## Delivery sequence
 
