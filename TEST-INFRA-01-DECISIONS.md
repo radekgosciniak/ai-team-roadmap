@@ -1,6 +1,6 @@
 # TEST-INFRA-01 • Approved decisions for PKG-1
 
-**PKG-1 remains blocked after independent review of FIX-01 at 8604d02.** All five original reproductions passed. Additional failures affect child exit preservation, evidence completeness and privacy. Independent synthetic tests passed 66/68 with CIM and Git ownership limitations. [FIX-02 independent review](TEST-INFRA-PKG-1-FIX-02-REVIEW.md) for local 9a66879 was handed to Codex B on 15 December. Awaiting verdict. Submitted synthetic logs show 104/104. The operator has not accepted key-collision risk or the proposed policy text. Publication, adoption and FULL remain on hold. [NQ-1 installation analysis](PKG-Q-NATIVE-DECISIONS-2026-12-14.md) proceeds independently. This register records the owner's decisions after the static plan. It supersedes conflicting PKG-1 proposals in the local planning reports.
+**15 December · FIX-02 blocked at 9a66879.** Codex B reproduced all 10 FIX-02 and five FIX-01 corrections and passed the 25-row matrix. The independent suite passed 102/104 with CIM and Git ownership failures. Additional fault cases keep adoption and publication blocked. [Claude B · FIX-03](TEST-INFRA-PKG-1-FIX-03.md) prepared. FULL disabled.
 
 | ID | Decision |
 |---|---|
@@ -45,6 +45,26 @@ Codex reproduced three defects on `eecfdbd502596be73d4f052dc0758740329fff81`. Al
 - **B1.** A completed child exits with 7. A subsequent owner-record write fails. The process record retains 7 and captured logs. The runner reports a separate error and exits nonzero. Verify any resulting checksums independently of completeness.
 - **B2.** Check both log destinations before launch. Handle failures during writes and finalization. Retain available bytes and any observed process result. Failed capture means incomplete evidence and a nonzero runner outcome. A successful child with empty output must remain distinguishable from a missing stream.
 - **B3.** A harmless canary in a valid session label must never reach owner metadata, structured evidence, diagnostics or command summaries. Check early failure paths and serialized representations using synthetic inputs only.
+
+## 15 December 2026 · D-TI-44–54
+
+| Decision | Approved scope |
+|---|---|
+| D-TI-44 | Authorize [FIX-03](TEST-INFRA-PKG-1-FIX-03.md) on local 9a66879. Synthetic Node tests only. |
+| D-TI-45 | Preserve an observed child result across synchronous stream shutdown errors. Record runner and capture failures separately. |
+| D-TI-46 | Parse every required JSON record and validate types, state-dependent requirements, outcome consistency and actual log lengths. |
+| D-TI-47 | Define one authoritative commit point. Reconcile ambiguous completion against visible validated evidence. A failure marker alone is insufficient. |
+| D-TI-48 | Finish outcome-changing checks before commit. Report later diagnostic failures separately. Unknown commitment cannot be reported as verified success. |
+| D-TI-49 | Isolate each CLI invocation's diagnostics, output routing and privacy context, including overlapping calls in one process. |
+| D-TI-50 | Fixed public schema keys may retain their literal name on collision only with explicit reporting and blocked publication. Reject colliding dynamic keys before persistence. No blanket key exemption. |
+| D-TI-51 | Apply privacy checks to every write including failure markers. Withhold publication on late or unassessed data and emit safe, consistent warnings. |
+| D-TI-52 | If privacy prevents disclosing the observed result, retain the real result internally and use an explicit withheld status in evidence. Never fabricate a replacement number or imply no launch. Fail closed on the conflict. |
+| D-TI-53 | Approve the limited D-TI-30 wording below in docs/TESTING-POLICY.md. No other policy edits. |
+| D-TI-54 | Extend the fault matrix, preserve prior tests and require independent delta review before any publication or adoption decision. |
+
+Approved wording for check
+
+> Polecenie check nie tworzy ani nie modyfikuje plików zarządzanych przez runner. System operacyjny i narzędzia pomocnicze mogą niezależnie aktualizować swoje pamięci podręczne.
 
 ## Deferred decisions
 

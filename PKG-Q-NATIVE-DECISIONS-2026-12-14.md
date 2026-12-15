@@ -1,6 +1,6 @@
 # Native qualification decisions · 14–15 December 2026
 
-**15 December · PS-1 blocked at 4630440.** B1 acquisition and B2 launch enforcement selected, TPM conditional. [Claude A · FIX-04](PS-1-FIX-04.md) and [Codex A · E4 design](TB-E4-ARCH-01.md) are prepared. B3.1 remains open. NQ-2/3 integration on hold. AUTH-NQ-A–H closed.
+**15 December · PS-1 blocked at 4630440.** B1 acquisition and B2 launch enforcement selected, TPM conditional. [Claude A · FIX-04](PS-1-FIX-04.md) handed off. [E4 design](TB-E4-ARCH-01.md) completed. [Codex A · synthetic model](TB-E4-SYN-01.md) prepared. B3.1 remains open. NQ-2/3 integration on hold. AUTH-NQ-A–H closed.
 
 [Verified merge checkpoint](CURRENT-STATUS-2026-12-14-PKG-Q-MERGE.md) · [External references](EXTERNAL-REPOSITORIES-ADOPTION-MAP.md)
 
@@ -162,6 +162,21 @@ The FIX-03 independent review accepted cases 1, 2, 3 and 6 within synthetic scop
 | D-NQ-75 | Authorize [TB-E4-ARCH-01](TB-E4-ARCH-01.md) as a static design of the minimum broker extension. No broker code, installation, service changes, native probes or TPM operations. |
 
 Independent delta review still required. No PS-2/3 implementation, production trust, provider execution, product publication or merge is authorized.
+
+## 15 December 2026 · D-NQ-76–83
+
+| Decision | Approved scope |
+|---|---|
+| D-NQ-76 | Preserve custody-only behavior, refusals and existing tests unchanged. |
+| D-NQ-77 | Keep E4 a separate, default-off capability. No service mode or production route is enabled. |
+| D-NQ-78 | Model one active Claude qualification session with one attempt in flight. |
+| D-NQ-79 | Require an ordered decision before creation and another before resume. Effective revocation before creation means zero new calls. Between creation and resume it means zero resumes and termination. After resume it means stop the job and prevent further attempts. |
+| D-NQ-80 | Model shared ordering with PS-3. Unknown continuity, pending publication or lost exclusion prevents progress. Actual cross-process coordination remains open. |
+| D-NQ-81 | Count creation calls, successful creations and resumes separately from authorizations, checks and helper activity. |
+| D-NQ-82 | Authorize [TB-E4-SYN-01](TB-E4-SYN-01.md) in a separate local worktree. Deterministic test model only. No service, real IPC, child launch, OS integration or TPM operations. |
+| D-NQ-83 | Require independent review by a different session from the model author. Review PS-1 separately. No automatic adoption or native authorization. |
+
+U2 isolation and exclusion during service failure remain unproven. D-NQ-75's design phase is complete. D-NQ-82 is limited to the first synthetic increment in §6.
 
 ## Delivery sequence
 
