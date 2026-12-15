@@ -1,6 +1,6 @@
 # Native qualification decisions · 14–15 December 2026
 
-**15 December · [PS-1 FIX-04](PS-1-FIX-04-DELTA-REVIEW.md) awaits independent review.** Claude C implemented the E4 model after the original session could not create the worktree. Independent review blocked 94b7f29. [E4 synthetic corrections](TB-E4-SYN-01-FIX-01.md) authorized. B3.1 remains open. NQ-2/3 integration on hold. AUTH-NQ-A–H closed.
+**15 December · E4 and PS-1 remain under review.** [PS-1 FIX-04](PS-1-FIX-04-DELTA-REVIEW.md) passed image binding, alias checks and synthetic creation ordering. Evidence of a genuine permitted retry remains outstanding. [E4 FIX-02](TB-E4-SYN-01-FIX-02.md) authorized after review of ef7a446. B3.1 remains open. NQ-2/3 integration on hold. AUTH-NQ-A–H closed.
 
 [Verified merge checkpoint](CURRENT-STATUS-2026-12-14-PKG-Q-MERGE.md) · [External references](EXTERNAL-REPOSITORIES-ADOPTION-MAP.md)
 
@@ -192,6 +192,31 @@ U2 isolation and exclusion during service failure remain unproven. D-NQ-75's des
 | D-NQ-91 | Require independent delta review before considering the next model increment. No changes to the service, native execution or broader integration. |
 
 PS-1 FIX-04 at 4190c6f is a separate candidate. Submitted FAST fix03 + fix04 16/16, INTEGRATION 806/32/6. The open cross-process obligations remain outside the single-process model.
+
+## 15 December 2026 · D-NQ-92–99
+
+Claude B's independent review of Claude C's ef7a446 confirmed the original generation, PS-1 context and continuity corrections. A closed suspended session could still resume and settle successfully. The retry classification also needs an explicit rule.
+
+| Decision | Approved scope |
+|---|---|
+| D-NQ-92 | Authorize [E4 FIX-02](TB-E4-SYN-01-FIX-02.md) in the deterministic test model only. |
+| D-NQ-93 | Closing a session prevents resume, successful settlement and new attempts. Stop an outstanding job exactly once. Permit cleanup without reopening. |
+| D-NQ-94 | Use the closed retry policy below per step. No blanket retry from Inconclusive or caller-supplied classification. |
+| D-NQ-95 | Provider exit status or parsed output alone cannot authorize retry. Require independent trusted evidence of the cause. |
+| D-NQ-96 | Bind retry permission to the same session, generation, step and preceding attempt. Consume it once. Invalidate stale rights on error or closure. |
+| D-NQ-97 | Uncertain continuity requiring recovery blocks a new session until recovery is explicitly resolved. A later Matching observation alone cannot restore authority. |
+| D-NQ-98 | Independently validate retry, generation and terminal-state event order from the trace. |
+| D-NQ-99 | Require independent delta review before broader work. No production policy changes, integration or native authorization. |
+
+### Shared retry decision for E4 and PS-1 assessment
+
+| Condition | Decision |
+|---|---|
+| Preliminary version, unknown step or step with no explicit retry policy | Single attempt |
+| Explicitly retryable measurement with trusted confirmation of a transient infrastructure failure before any process was created | Eligible for a fresh one-use permit, subject to all current checks and a maximum of three total attempts including the first |
+| API failure with uncertain effect, ambiguous process state, provider nonzero exit, malformed output, loss of integrity or continuity, or any unlisted cause | No retry |
+
+Count entry to a creation API separately from successful process creation. Failure alone never proves transience or absence of a process. A prior permit never survives consumption. A fresh permit requires its own eligible outcome. Compare PS-1 FIX-05 evidence against this target and distinguish existing product behavior from target policy. Report any mismatch separately. No production edits authorized here.
 
 ## Delivery sequence
 

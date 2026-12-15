@@ -1,6 +1,6 @@
 # TEST-INFRA-01 • Approved decisions for PKG-1
 
-**15 December · [FIX-03 independent review](TEST-INFRA-PKG-1-FIX-03-REVIEW.md) pending at 8a9d0f7.** Claude B reports 147/147 synthetic tests. D-TI-50 has not been extended to control values or filenames. Review the outstanding cross-checks in RESULT §11. Publication and adoption blocked. FULL disabled.
+**15 December · FIX-03 blocked at 8a9d0f7.** Codex A measured 145/147 with CIM and Git ownership failures. Claude C measured 147/147 on another host. Both reported remaining issues. [Claude B · FIX-04](TEST-INFRA-PKG-1-FIX-04.md) authorized. Publication and adoption blocked. FULL disabled.
 
 | ID | Decision |
 |---|---|
@@ -65,6 +65,19 @@ Codex reproduced three defects on `eecfdbd502596be73d4f052dc0758740329fff81`. Al
 Approved wording for check
 
 > Polecenie check nie tworzy ani nie modyfikuje plików zarządzanych przez runner. System operacyjny i narzędzia pomocnicze mogą niezależnie aktualizować swoje pamięci podręczne.
+
+## 15 December 2026 · D-TI-55–62
+
+| Decision | Approved scope |
+|---|---|
+| D-TI-55 | Authorize [FIX-04](TEST-INFRA-PKG-1-FIX-04.md) at 8a9d0f7 using both independent reviews. Synthetic Node only. |
+| D-TI-56 | Define the valid state and outcome matrix for each supported run path, including pre-launch refusals and captured command failure. |
+| D-TI-57 | Check required and forbidden records and their meaning in both directions. Validate the bytes covered by the manifest independently of earlier readback. |
+| D-TI-58 | Reconcile transient postcommit ENOENT separately from confirmed loss. Report unresolved evidence as unverified, never successful. |
+| D-TI-59 | Classify fields by artifact, exact structural position and role. A matching name alone cannot exempt dynamic data. |
+| D-TI-60 | Extend D-TI-50 only to explicitly enumerated fixed control values at their defined positions and exact constant filenames. On collision require explicit safe diagnostics and blocked publication. Exclude dynamic data and arbitrary composite strings. |
+| D-TI-61 | Include every late write, marker and diagnostic in the privacy decision. Never claim clean publication on unknown state. |
+| D-TI-62 | Preserve all 147 existing tests and assertions. Add negative controls and independent verification, then require a separate delta review. |
 
 ## Deferred decisions
 
