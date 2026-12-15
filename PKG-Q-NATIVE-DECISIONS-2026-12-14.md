@@ -1,6 +1,6 @@
 # Native qualification decisions · 14–15 December 2026
 
-**15 December · [PS-1 Draft PR authorized](PS-1-PUBLISH-01.md) at e0577a7, publication pending.** Original synthetic scope accepted. Merge on hold. E4 FIX-03 awaits independent review. B3.1 remains open. NQ-2/3 integration on hold. AUTH-NQ-A–H closed.
+**15 December · [Draft PR #105](https://github.com/radekgosciniak/AI-Development-Team/pull/105) published at e0577a7. [Validation authorized](PS-1-VALIDATION-01.md).** Merge on hold. B3.1 open. NQ-2/3 integration on hold. AUTH-NQ-A–H closed.
 
 [Verified merge checkpoint](CURRENT-STATUS-2026-12-14-PKG-Q-MERGE.md) · [External references](EXTERNAL-REPOSITORIES-ADOPTION-MAP.md)
 
@@ -254,6 +254,18 @@ The approved local profile still requires evidence for trusted creation and cros
 | D-NQ-122 | Adopt a private per-attempt journal and a versioned final result retaining the history of earlier observations. |
 | D-NQ-123 | Decide retention, key protection and recovery evidence before implementation. No implementation authorized here. |
 | D-NQ-124 | Defer Codex retry handling to a separate profile. |
+
+## 15 December 2026 · D-NQ-125–129
+
+[PS-1-VALIDATION-01](PS-1-VALIDATION-01.md) follows publication under D-NQ-115–117.
+
+| Decision | Scope |
+|---|---|
+| D-NQ-125 | Authorize Claude A to run one direct serial Rust library FULL at e0577a7c2ed8d1b8f1f5a3462da1fd1e06a3a88d. No duplicate or automatic retry. TEST-INFRA FULL stays disabled. |
+| D-NQ-126 | Run fresh TypeScript checks and the relevant Node UI suites on that same revision. |
+| D-NQ-127 | Use isolated short fixture paths, existing AGCAT root, fresh empty recovery base and child-only environment. No live providers. |
+| D-NQ-128 | Compare individual failures with historical evidence. Report 36 recovery cases, W6, PKI prerequisites, tc4 and new or unexplained failures separately. Preserve actual exits. |
+| D-NQ-129 | Keep #105 in Draft pending evidence review and a separate operator decision. No approval to merge or run native qualification. |
 
 ## Delivery sequence
 
