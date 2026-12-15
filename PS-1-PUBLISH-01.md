@@ -1,0 +1,11 @@
+# Claude A · PS-1-PUBLISH-01
+
+The operator approved [D-NQ-115–124](PKG-Q-NATIVE-DECISIONS-2026-12-14.md). Perform only the authorized publication to private radekgosciniak/AI-Development-Team. This supersedes the earlier preparation-only limit for the named branch and Draft PR. Do not merge.
+
+1. Read the local TRUSTED-CLI PS-1-PUBLISH-PREP-01 RESULT and PR-DRAFT. Verify their SHA-256 files. Expected RESULT e276b3fc7e754d9bdeec2db08280f8e31332bee91c80e8a4eeaec18fa79b1501 and PR-DRAFT e6e01512e0d8129da86bc8bc2bc5484faf8fe449c0e0a18aff488cea649a04ba. Preserve author metadata without repeating personal addresses.
+2. In AI-Development-Team-nq1 verify origin identity, private visibility, clean feat/nq-1-qualification-session and exact HEAD e0577a7c2ed8d1b8f1f5a3462da1fd1e06a3a88d. Refresh origin/main only. Confirm base c9734394e77b4dbe634c3bd3e302b0bf58f40f82, linear ancestry, 14 commits, 34 files under ui/, +5767/-107. Recheck scope and privacy. Stop on mismatch or inability to verify. No rebase or history edits.
+3. Recheck exact remote branch and PR state. If absent, push only the validated SHA to refs/heads/feat/nq-1-qualification-session, without force or tags. If already at that SHA, skip push. Stop for unexpected branch state, competing PR, changed base or privacy issue. Confirm remote SHA before creating a PR.
+4. Open exactly one Draft PR into main using the reviewed local description. If an identical draft exists, verify and report it without duplication. Do not publish local evidence, logs, attachments or addresses. Do not mark ready, enable auto-merge, merge or delete branches. If only push succeeds, report the partial result and preserve the branch.
+5. Confirm URL, draft/open state, head SHA, base, diff totals and unchanged main. Record available check status without claiming success for absent checks. Write local reports/TRUSTED-CLI/PS-1-PUBLISH-01-RESULT.md and checksum. Report in Polish and stop.
+
+No new code, commits, builds, test runs, other worktrees, roadmap edits, credentials changes, providers or native operations. FULL and current UI validation require a later assignment. B3.1 and production retry compliance remain open. No NQ-2/3 integration or native authorization.

@@ -1,6 +1,6 @@
 # TEST-INFRA-01 • Approved decisions for PKG-1
 
-**15 December · FIX-04 blocked at 49060d2.** Independent review passed the bounded D-TI-60 interpretation. Additional faults A–C require [FIX-05](AI-TEAM-2026-12-15-BATCH-02.md#claude-b). [PKG-2 planning](AI-TEAM-2026-12-15-BATCH-02.md#codex-a) is static only. Publication, adoption and FULL remain blocked.
+**15 December · FIX-05 at 05ef033 awaits independent review.** PKG-2 scope approved. Publication, adoption and FULL remain blocked.
 
 | ID | Decision |
 |---|---|
@@ -93,8 +93,21 @@ Approved wording for check
 
 Static PKG-2 scoping is approved. No PKG-2 implementation, schema release or other deferred decision is implied.
 
+## 15 December 2026 · D-TI-70–77
+
+| Decision | Approved PKG-2 scope |
+|---|---|
+| D-TI-70 | Extend PKG-1 with Node 24 and its standard library. |
+| D-TI-71 | Include group and run manifests, integrity receipt and derivative report. |
+| D-TI-72 | Classification v1 for libtest and TAP only. |
+| D-TI-73 | Keep original exit codes and observations. Detect silent skips, unmet prerequisites and incomplete evidence. |
+| D-TI-74 | Never automatically convert FAIL to PASS. |
+| D-TI-75 | Prepare data for baselines and known failures. Defer management to PKG-3. |
+| D-TI-76 | Exclude automatic retention, Python, W6 and FULL from the first scope. Preserve the existing evidence. |
+| D-TI-77 | Require a positive independent FIX-05 review before integration. No PKG-2 execution assignment or product adoption is implied. |
+
 ## Deferred decisions
 
-D-TI-02–04 and D-TI-07–17 remain undecided. PKG-1 does not authorize PKG-2+, a formal schema release, automatic failure reclassification, baseline management, PKI generation, a collector run, retention cleanup or GUI work. The original FULL approval requirement remains in force. Until the authorization mechanism is settled, keep FULL disabled in the runner if authorization cannot be established.
+D-TI-02–04 and D-TI-07–17 remain open only where not resolved by the later scope decisions. PKG-1 does not authorize PKG-2+, a formal schema release, automatic failure reclassification, baseline management, PKI generation, a collector run, retention cleanup or GUI work. The original FULL approval requirement remains in force. Until the authorization mechanism is settled, keep FULL disabled in the runner if authorization cannot be established.
 
 PKG-1–3 are recommended before NQ-3 validation. Their completion is not a prerequisite for NQ-2 or NQ-3. NQ integration remains subject to D-NQ-37.

@@ -1,6 +1,6 @@
 # Native qualification decisions · 14–15 December 2026
 
-**15 December · PS-1 accepted for its original synthetic scope at e0577a7.** Production retry policy remains a separate gap. E4 FIX-02 requires corrections. [Assignments](AI-TEAM-2026-12-15-BATCH-02.md). B3.1 remains open. NQ-2/3 integration on hold. AUTH-NQ-A–H closed.
+**15 December · [PS-1 Draft PR authorized](PS-1-PUBLISH-01.md) at e0577a7, publication pending.** Original synthetic scope accepted. Merge on hold. E4 FIX-03 awaits independent review. B3.1 remains open. NQ-2/3 integration on hold. AUTH-NQ-A–H closed.
 
 [Verified merge checkpoint](CURRENT-STATUS-2026-12-14-PKG-Q-MERGE.md) · [External references](EXTERNAL-REPOSITORIES-ADOPTION-MAP.md)
 
@@ -239,6 +239,21 @@ Count entry to a creation API separately from successful process creation. Failu
 | D-NQ-114 | Require independent E4 delta review before further expansion. No automatic release or integration. |
 
 The approved local profile still requires evidence for trusted creation and cross-process lifecycle protection. No change to AUTH-NQ-A–H.
+
+## 15 December 2026 · D-NQ-115–124
+
+| Decision | Approved scope |
+|---|---|
+| D-NQ-115 | Authorize Claude A to push only e0577a7c2ed8d1b8f1f5a3462da1fd1e06a3a88d on feat/nq-1-qualification-session and open one Draft PR to main in the private product repository. No merge. |
+| D-NQ-116 | Preserve existing Git author metadata. No rewriting or disclosure of personal data in PR text or reports. |
+| D-NQ-117 | Require FULL and fresh UI tests before a separate merge decision. This assignment authorizes neither test execution nor merge. |
+| D-NQ-118 | Accept ClaudeWindowsX64_AB as the initial retry contract profile. |
+| D-NQ-119 | Claude A-1, A-2 and B-1 are conditionally eligible for at most three attempts total per process-creating measurement, subject to D-NQ-94–96. |
+| D-NQ-120 | PreVersion is single-shot and distinct from A-1 even when both use the same arguments. |
+| D-NQ-121 | Keep the target production retry cause allowlist empty until trusted sources are approved. Current Inconclusive behavior is a known implementation gap. |
+| D-NQ-122 | Adopt a private per-attempt journal and a versioned final result retaining the history of earlier observations. |
+| D-NQ-123 | Decide retention, key protection and recovery evidence before implementation. No implementation authorized here. |
+| D-NQ-124 | Defer Codex retry handling to a separate profile. |
 
 ## Delivery sequence
 
