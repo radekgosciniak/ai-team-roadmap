@@ -1,6 +1,6 @@
 # TEST-INFRA-01 • Approved decisions for PKG-1
 
-**16 December · FIX-06 HOLD at 318fdce.** [Codex A · state matrix](TEST-INFRA-PKG-1-STATE-MATRIX-01.md) precedes FIX-07. [Claude C · PKG-2 design review](TEST-INFRA-PKG-2-DESIGN-01-INDEPENDENT-REVIEW.md) proceeds independently. D-P2-01–15 remain proposals. No publication, adoption, integration or runner FULL.
+**16 December · FIX-06 HOLD at 318fdce.** [Codex A · state matrix](TEST-INFRA-PKG-1-STATE-MATRIX-01.md) available. [PKG-2 review](TEST-INFRA-PKG-2-DESIGN-01-INDEPENDENT-REVIEW.md) requires changes. [Design correction](TEST-INFRA-PKG-2-DESIGN-FIX-01.md) assigned to Claude B after E4 analysis. D-P2-01–15 remain proposals. No publication, adoption, integration or runner FULL.
 
 | ID | Decision |
 |---|---|
@@ -137,6 +137,12 @@ Static PKG-2 scoping is approved. No PKG-2 implementation, schema release or oth
 | D-TI-92 | Require a positive independent FIX-07 review covering the FIX-06 HOLD before publication planning, adoption preparation or integration. D-TI-84 remains unsatisfied pending that review. |
 
 [PKG-2 design](TEST-INFRA-PKG-2-DESIGN-01-INDEPENDENT-REVIEW.md) receives an independent static review by Claude C. No PKG-2 implementation authorization.
+
+## 16 December 2026 · PKG-2 design correction
+
+| ID | Decision |
+|---|---|
+| D-TI-93 | Authorize Claude B to prepare [TEST-INFRA-PKG-2-DESIGN-FIX-01](TEST-INFRA-PKG-2-DESIGN-FIX-01.md) after the E4 validator analysis. Address all three P1 and nine P2 findings, V-1–V-4 and the 15 pending operator decisions on paper. No implementation or change to the FIX-07 handoff and review requirements. |
 
 ## Deferred decisions
 

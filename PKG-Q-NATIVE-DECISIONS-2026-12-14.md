@@ -2,6 +2,8 @@
 
 **16 December · NQ-RETRY-01 acceptance on hold.** [Claude A · bounded synthetic correction](NQ-RETRY-01-FIX-01.md) and [Claude D · contract review](NQ-RETRY-01-CONTRACT-REVIEW.md) can proceed independently. Codex A reviews the corrected model after the PKG-1 matrix. PS-1 merge verified. E4 FIX-04 blocked. B3.1 open. AUTH-NQ-A–H closed. NQ-2/3 integration on hold.
 
+**PS-3 · [PS3-0b](PS3-0b.md) authorized for Claude C.** The independent architecture review identified three P1 gaps. The synthetic lifecycle model remains on hold.
+
 [Verified merge checkpoint](CURRENT-STATUS-2026-12-14-PKG-Q-MERGE.md) · [External references](EXTERNAL-REPOSITORIES-ADOPTION-MAP.md)
 
 The implementation baseline is [c973439](https://github.com/radekgosciniak/AI-Development-Team/commit/c9734394e77b4dbe634c3bd3e302b0bf58f40f82). The merged code rejects incomplete evidence. Native admission remains unavailable. B-3 is incomplete for both providers, and all 12 Stage C checks are still inconclusive. Codex also lacks A-4/A-5 measurements, complete B-2 and an approved MXC recheck.
@@ -334,6 +336,12 @@ PS3-D01 through PS3-D14 are endorsed as design direction only, subject to [indep
 | D-NQ-157 | Authorize [Claude A](NQ-RETRY-01-FIX-01.md) to correct measurement binding in the isolated synthetic model before a retry is allowed. No production changes. |
 | D-NQ-158 | Reassess M12 against observable journal ordering as well as final state. Record the evidence for any equivalence claim. |
 | D-NQ-159 | Preserve the 47 existing tests. Codex A independently reviews the complete corrected candidate after the PKG-1 matrix and FIX-01 handoff. No partial review or author test run confers acceptance. |
+
+## 16 December 2026 · PS-3 design correction
+
+| ID | Decision |
+|---|---|
+| D-NQ-160 | Authorize Claude C to prepare [PS3-0b](PS3-0b.md), a versioned design annex addressing the independent review, Q-1–Q-10 and all 26 timelines. The earlier direction remains provisional where challenged. The operator has not decided the ten answers or authorized implementation, fencing, native probes or changes to E4. |
 
 ## Delivery sequence
 
