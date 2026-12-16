@@ -1,6 +1,6 @@
 # TEST-INFRA-01 • Approved decisions for PKG-1
 
-**16 December · Independent FIX-05 review on 05ef033 found two blockers. [FIX-06](TEST-INFRA-PKG-1-FIX-06.md) authorized for Claude B.** Publication, adoption, PKG-2 integration and runner FULL remain on hold.
+**16 December · [FIX-06](TEST-INFRA-PKG-1-FIX-06.md) submitted at 318fdce. Independent verdict pending.** Claude B may prepare [PKG-2 technical design](TEST-INFRA-PKG-2-DESIGN-01.md). Publication, adoption, integration and runner FULL remain on hold.
 
 | ID | Decision |
 |---|---|
@@ -117,6 +117,12 @@ Static PKG-2 scoping is approved. No PKG-2 implementation, schema release or oth
 | D-TI-82 | Preserve all 243 existing tests and assertions unchanged. |
 | D-TI-83 | Require targeted RED/GREEN evidence and a boundary matrix with independent verification after fault injection ends. |
 | D-TI-84 | Require positive independent FIX-06 review covering the remaining FIX-05 findings before publication, adoption or PKG-2 integration. This is the follow-up gate to D-TI-77. No automatic release. |
+
+## 16 December 2026 · Technical design
+
+| ID | Assignment scope |
+|---|---|
+| D-TI-85 | Claude B prepares [TEST-INFRA-PKG-2-DESIGN-01](TEST-INFRA-PKG-2-DESIGN-01.md) under D-TI-70–76 and D-TI-84. Static design only. FIX-06 is a provisional reference. No implementation or adoption. |
 
 ## Deferred decisions
 

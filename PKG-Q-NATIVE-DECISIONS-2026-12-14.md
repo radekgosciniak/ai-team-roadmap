@@ -1,6 +1,6 @@
 # Native qualification decisions · 14–16 December 2026
 
-**16 December · [PR #105](https://github.com/radekgosciniak/AI-Development-Team/pull/105) merge authorized, execution pending.** [Claude A](PS-1-MERGE-01.md) performs the merge. [Codex A](PS-1-POST-MERGE-VERIFY-01.md) verifies it independently afterwards. [E4 FIX-04](TB-E4-SYN-01-FIX-04.md) remains separate. B3.1 and production NQ-RETRY-01 open. NQ-2/3 integration on hold. AUTH-NQ-A–H closed.
+**16 December · [PR #105](https://github.com/radekgosciniak/AI-Development-Team/pull/105) merged and independently verified at 4ca6728c.** [Claude A · retry implementation](NQ-RETRY-01.md) starts with the isolated synthetic model. [Claude C · PS-3 design](PS-3-ARCH-01.md) is static only. [E4 FIX-04](TB-E4-SYN-01-FIX-04.md) awaits independent verdict. B3.1 and production retry remain open. AUTH-NQ-A–H closed. NQ-2/3 integration on hold.
 
 [Verified merge checkpoint](CURRENT-STATUS-2026-12-14-PKG-Q-MERGE.md) · [External references](EXTERNAL-REPOSITORIES-ADOPTION-MAP.md)
 
@@ -290,6 +290,16 @@ The approved local profile still requires evidence for trusted creation and cros
 | D-NQ-141 | Preserve the source branch, commit history, all worktrees and evidence. No cleanup or history rewriting. |
 | D-NQ-142 | Require [independent post-merge verification](PS-1-POST-MERGE-VERIFY-01.md) by Codex A after Claude A reports completion. |
 | D-NQ-143 | Keep B3.1 and production NQ-RETRY-01 open, AUTH-NQ-A–H closed and NQ-2/3 integration on hold. No native qualification, provider admission or Functional MVP acceptance. |
+
+## 16 December 2026 · Verified PS-1 checkpoint and next assignments
+
+D-NQ-142 completed. Merge 4ca6728cdd969244af12cd89c250b0352c14114c has the approved parents and candidate tree. Independent post-merge report SHA-256 9927158854725ecf0986bd5dc8522384f4da45134830ca432af2bc888508909b. PS-1 accepted within its original synthetic scope.
+
+| ID | Assignment scope |
+|---|---|
+| D-NQ-144 | Claude A implements [NQ-RETRY-01](NQ-RETRY-01.md) starting with the test-only measurement model from the approved retry plan. D-NQ-118–124 apply. |
+| D-NQ-145 | Model observation history and recovery in memory. Keep production causes empty in the target contract. Preserve historical tests and submit the production integration decisions under D-NQ-123 separately. |
+| D-NQ-146 | Claude C prepares [PS-3-ARCH-01](PS-3-ARCH-01.md) for version lifecycle, revocation and shared ordering with E4. Static design only. |
 
 ## Delivery sequence
 
