@@ -1,6 +1,6 @@
 # Native qualification decisions · 14–16 December 2026
 
-**16 December · [E4 FIX-04](TB-E4-SYN-01-FIX-04.md) authorized for Claude C.** [PS-1 validation](PS-1-VALIDATION-01.md) reported complete. Independent assessment pending. [PR #105](https://github.com/radekgosciniak/AI-Development-Team/pull/105) stays Draft. B3.1 open. NQ-2/3 integration on hold. AUTH-NQ-A–H closed.
+**16 December · [PR #105](https://github.com/radekgosciniak/AI-Development-Team/pull/105) merge authorized, execution pending.** [Claude A](PS-1-MERGE-01.md) performs the merge. [Codex A](PS-1-POST-MERGE-VERIFY-01.md) verifies it independently afterwards. [E4 FIX-04](TB-E4-SYN-01-FIX-04.md) remains separate. B3.1 and production NQ-RETRY-01 open. NQ-2/3 integration on hold. AUTH-NQ-A–H closed.
 
 [Verified merge checkpoint](CURRENT-STATUS-2026-12-14-PKG-Q-MERGE.md) · [External references](EXTERNAL-REPOSITORIES-ADOPTION-MAP.md)
 
@@ -279,6 +279,17 @@ The approved local profile still requires evidence for trusted creation and cros
 | D-NQ-135 | Independently verify retry permit generation at issuance and consumption against the session and measurement. |
 | D-NQ-136 | Preserve all 44 tests and previous mutation controls. Explain any observable changes and re-evaluate surviving mutants if assumptions change. |
 | D-NQ-137 | Require independent synthetic delta review. No expansion into P10, production, native execution or TPM. |
+
+## 16 December 2026 · D-NQ-138–143
+
+| ID | Decision |
+|---|---|
+| D-NQ-138 | Accept the independent [PS-1 validation](PS-1-MERGE-01.md#validation-evidence) regression comparison for e0577a7. No new failures or removed tests identified. |
+| D-NQ-139 | Accept documented limitations for this merge. Preserve 31 tc1 and one W6 failure, nine ignored Rust tests, 20 historical Node failures and eight skips. No new FULL on the unchanged pair. |
+| D-NQ-140 | Authorize Claude A to mark [#105](https://github.com/radekgosciniak/AI-Development-Team/pull/105) ready and merge only e0577a7c2ed8d1b8f1f5a3462da1fd1e06a3a88d into main at c9734394e77b4dbe634c3bd3e302b0bf58f40f82 using a standard two-parent merge commit under [PS-1-MERGE-01](PS-1-MERGE-01.md). |
+| D-NQ-141 | Preserve the source branch, commit history, all worktrees and evidence. No cleanup or history rewriting. |
+| D-NQ-142 | Require [independent post-merge verification](PS-1-POST-MERGE-VERIFY-01.md) by Codex A after Claude A reports completion. |
+| D-NQ-143 | Keep B3.1 and production NQ-RETRY-01 open, AUTH-NQ-A–H closed and NQ-2/3 integration on hold. No native qualification, provider admission or Functional MVP acceptance. |
 
 ## Delivery sequence
 
