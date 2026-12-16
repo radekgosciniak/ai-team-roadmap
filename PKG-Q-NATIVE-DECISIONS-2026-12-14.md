@@ -1,6 +1,6 @@
 # Native qualification decisions · 14–16 December 2026
 
-**16 December · PS-1 merge verified. E4 FIX-04 blocked on trace validation.** [Claude B · validator analysis](TB-E4-VALIDATOR-DESIGN-REVIEW-01.md) precedes FIX-05. [Claude A · PS-3 design review](PS-3-ARCH-01-INDEPENDENT-REVIEW.md) runs separately. [NQ-RETRY-01](NQ-RETRY-01.md) awaits independent verdict. B3.1 open. AUTH-NQ-A–H closed. NQ-2/3 integration on hold.
+**16 December · NQ-RETRY-01 acceptance on hold.** [Claude A · bounded synthetic correction](NQ-RETRY-01-FIX-01.md) and [Claude D · contract review](NQ-RETRY-01-CONTRACT-REVIEW.md) can proceed independently. Codex A reviews the corrected model after the PKG-1 matrix. PS-1 merge verified. E4 FIX-04 blocked. B3.1 open. AUTH-NQ-A–H closed. NQ-2/3 integration on hold.
 
 [Verified merge checkpoint](CURRENT-STATUS-2026-12-14-PKG-Q-MERGE.md) · [External references](EXTERNAL-REPOSITORIES-ADOPTION-MAP.md)
 
@@ -324,6 +324,16 @@ PS3-D01 through PS3-D14 are endorsed as design direction only, subject to [indep
 - D05–08 cover four withdrawal scopes, publication quiescence, machine-wide ordering and version selection through a fresh revision.
 - D09–12 cover issuer rotation, retention without deletion, conditional continuity providers and independent recovery obligations. TPM remains provisional, with no automatic fallback.
 - D13–14 defer fencing and suspended Job timeout decisions. The blocked E4 review does not satisfy a positive integration gate. No PS3-SYN-01, PS3-SYN-02 or production implementation is authorized.
+
+## 16 December 2026 · D-NQ-155–159
+
+| ID | Decision |
+|---|---|
+| D-NQ-155 | Record Codex B's interrupted review of a578c17e. No completed independent report was available at this checkpoint. Treat the measurement-binding and M12 observations as preliminary. No further work depends on resuming that session. |
+| D-NQ-156 | Hold acceptance pending a full independent review. [Claude D](NQ-RETRY-01-CONTRACT-REVIEW.md) reviews documentation only and may work in parallel. |
+| D-NQ-157 | Authorize [Claude A](NQ-RETRY-01-FIX-01.md) to correct measurement binding in the isolated synthetic model before a retry is allowed. No production changes. |
+| D-NQ-158 | Reassess M12 against observable journal ordering as well as final state. Record the evidence for any equivalence claim. |
+| D-NQ-159 | Preserve the 47 existing tests. Codex A independently reviews the complete corrected candidate after the PKG-1 matrix and FIX-01 handoff. No partial review or author test run confers acceptance. |
 
 ## Delivery sequence
 
