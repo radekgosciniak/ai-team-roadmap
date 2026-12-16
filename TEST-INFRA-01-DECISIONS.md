@@ -1,6 +1,6 @@
 # TEST-INFRA-01 • Approved decisions for PKG-1
 
-**16 December · [FIX-06](TEST-INFRA-PKG-1-FIX-06.md) submitted at 318fdce. Independent verdict pending.** Claude B may prepare [PKG-2 technical design](TEST-INFRA-PKG-2-DESIGN-01.md). Publication, adoption, integration and runner FULL remain on hold.
+**16 December · FIX-06 HOLD at 318fdce.** [Codex A · state matrix](TEST-INFRA-PKG-1-STATE-MATRIX-01.md) precedes FIX-07. [Claude C · PKG-2 design review](TEST-INFRA-PKG-2-DESIGN-01-INDEPENDENT-REVIEW.md) proceeds independently. D-P2-01–15 remain proposals. No publication, adoption, integration or runner FULL.
 
 | ID | Decision |
 |---|---|
@@ -123,6 +123,20 @@ Static PKG-2 scoping is approved. No PKG-2 implementation, schema release or oth
 | ID | Assignment scope |
 |---|---|
 | D-TI-85 | Claude B prepares [TEST-INFRA-PKG-2-DESIGN-01](TEST-INFRA-PKG-2-DESIGN-01.md) under D-TI-70–76 and D-TI-84. Static design only. FIX-06 is a provisional reference. No implementation or adoption. |
+
+## 16 December 2026 · D-TI-86–92
+
+| ID | Decision |
+|---|---|
+| D-TI-86 | Authorize a bounded PKG-1 FIX-07 on 318fdce11099f312a36f011f9f653ee0a224c1a0 for Claude B after the [independent matrix](TEST-INFRA-PKG-1-STATE-MATRIX-01.md) and a separate implementation handoff. Synthetic Node only. |
+| D-TI-87 | Once write_probe has been reached, require the exact valid root set for the selected group, including when a probe throws. Preserve legitimate early refusals. |
+| D-TI-88 | Distinguish a thrown probe, a completed negative probe and a later owner-state write failure. Validate stage, roots and probe results together. |
+| D-TI-89 | Codex A maps all PKG-1 lifecycle states, allowed combinations, contradictions and observable boundaries before implementation. Assess V-1–V-3 statically as separate questions. |
+| D-TI-90 | During FIX-07 generate deterministic synthetic contradictions, recompute manifests independently, then verify after removing injections. Include legal controls and exact expected outcomes. |
+| D-TI-91 | Preserve all 286 existing tests and the closed B and C guarantees. No blanket weakening of checks or PKG-2 features. |
+| D-TI-92 | Require a positive independent FIX-07 review covering the FIX-06 HOLD before publication planning, adoption preparation or integration. D-TI-84 remains unsatisfied pending that review. |
+
+[PKG-2 design](TEST-INFRA-PKG-2-DESIGN-01-INDEPENDENT-REVIEW.md) receives an independent static review by Claude C. No PKG-2 implementation authorization.
 
 ## Deferred decisions
 

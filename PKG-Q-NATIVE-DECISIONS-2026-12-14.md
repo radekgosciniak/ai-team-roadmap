@@ -1,6 +1,6 @@
 # Native qualification decisions · 14–16 December 2026
 
-**16 December · [PR #105](https://github.com/radekgosciniak/AI-Development-Team/pull/105) merged and independently verified at 4ca6728c.** [Claude A · retry implementation](NQ-RETRY-01.md) starts with the isolated synthetic model. [Claude C · PS-3 design](PS-3-ARCH-01.md) is static only. [E4 FIX-04](TB-E4-SYN-01-FIX-04.md) awaits independent verdict. B3.1 and production retry remain open. AUTH-NQ-A–H closed. NQ-2/3 integration on hold.
+**16 December · PS-1 merge verified. E4 FIX-04 blocked on trace validation.** [Claude B · validator analysis](TB-E4-VALIDATOR-DESIGN-REVIEW-01.md) precedes FIX-05. [Claude A · PS-3 design review](PS-3-ARCH-01-INDEPENDENT-REVIEW.md) runs separately. [NQ-RETRY-01](NQ-RETRY-01.md) awaits independent verdict. B3.1 open. AUTH-NQ-A–H closed. NQ-2/3 integration on hold.
 
 [Verified merge checkpoint](CURRENT-STATUS-2026-12-14-PKG-Q-MERGE.md) · [External references](EXTERNAL-REPOSITORIES-ADOPTION-MAP.md)
 
@@ -300,6 +300,30 @@ D-NQ-142 completed. Merge 4ca6728cdd969244af12cd89c250b0352c14114c has the appro
 | D-NQ-144 | Claude A implements [NQ-RETRY-01](NQ-RETRY-01.md) starting with the test-only measurement model from the approved retry plan. D-NQ-118–124 apply. |
 | D-NQ-145 | Model observation history and recovery in memory. Keep production causes empty in the target contract. Preserve historical tests and submit the production integration decisions under D-NQ-123 separately. |
 | D-NQ-146 | Claude C prepares [PS-3-ARCH-01](PS-3-ARCH-01.md) for version lifecycle, revocation and shared ordering with E4. Static design only. |
+
+## 16 December 2026 · D-NQ-147–154
+
+The FIX-04 review at 77ec19a found acceptance of inconsistent traces. It did not demonstrate those transitions through the public model operations.
+
+| ID | Decision |
+|---|---|
+| D-NQ-147 | Authorize Claude C to correct the synthetic validator in E4 FIX-05 on 77ec19a885011b61caf3742f6278cf041222e0c8 after [Claude B's analysis](TB-E4-VALIDATOR-DESIGN-REVIEW-01.md) and a separate implementation handoff. Before editing, reconcile the transition table with the independent analysis. |
+| D-NQ-148 | Bind events unambiguously to the current session, attempt identity and epoch. Never reuse stale state across boundaries. |
+| D-NQ-149 | Accept creation intent only in the proper phase of the active attempt. Invalidate stale intent on abort, closure and session changes. |
+| D-NQ-150 | Settlement refusal cannot satisfy a pending Job termination obligation. Require matching termination evidence, preserving legitimate orderings and real restart uncertainty. |
+| D-NQ-151 | Attribute continuity observations to the active attempt at the correct gate. Independently derive recovery obligations. |
+| D-NQ-152 | Bind measurements to current session, attempt, generation and phase. A previous measurement cannot justify a later permit. |
+| D-NQ-153 | Systematically test deletion, duplication, reordering and substitution of events, including consistent counter edits. Include valid controls. |
+| D-NQ-154 | Preserve all prior guarantees, 48 tests and 89 mutation controls. Require independent synthetic review before acceptance. No P10 implementation or native authorization. |
+
+## 16 December 2026 · PS-3 architectural direction
+
+PS3-D01 through PS3-D14 are endorsed as design direction only, subject to [independent review](PS-3-ARCH-01-INDEPENDENT-REVIEW.md). The reference is PS-3-ARCH-01-DECISIONS.md, SHA-256 3cc9468bc1777a2d667da9e88aeea9e15096d400ae43cd460ee3aa4650ad1cb8.
+
+- D01–04 cover logical authority split, installationGeneration versus storeSeq, chained conditional anchor updates and binding qualification to generation.
+- D05–08 cover four withdrawal scopes, publication quiescence, machine-wide ordering and version selection through a fresh revision.
+- D09–12 cover issuer rotation, retention without deletion, conditional continuity providers and independent recovery obligations. TPM remains provisional, with no automatic fallback.
+- D13–14 defer fencing and suspended Job timeout decisions. The blocked E4 review does not satisfy a positive integration gate. No PS3-SYN-01, PS3-SYN-02 or production implementation is authorized.
 
 ## Delivery sequence
 
