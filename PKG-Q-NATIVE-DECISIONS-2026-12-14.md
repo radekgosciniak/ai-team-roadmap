@@ -1,6 +1,6 @@
-# Native qualification decisions · 14–15 December 2026
+# Native qualification decisions · 14–16 December 2026
 
-**15 December · [Draft PR #105](https://github.com/radekgosciniak/AI-Development-Team/pull/105) published at e0577a7. [Validation authorized](PS-1-VALIDATION-01.md).** Merge on hold. B3.1 open. NQ-2/3 integration on hold. AUTH-NQ-A–H closed.
+**16 December · [E4 FIX-04](TB-E4-SYN-01-FIX-04.md) authorized for Claude C.** [PS-1 validation](PS-1-VALIDATION-01.md) reported complete. Independent assessment pending. [PR #105](https://github.com/radekgosciniak/AI-Development-Team/pull/105) stays Draft. B3.1 open. NQ-2/3 integration on hold. AUTH-NQ-A–H closed.
 
 [Verified merge checkpoint](CURRENT-STATUS-2026-12-14-PKG-Q-MERGE.md) · [External references](EXTERNAL-REPOSITORIES-ADOPTION-MAP.md)
 
@@ -266,6 +266,19 @@ The approved local profile still requires evidence for trusted creation and cros
 | D-NQ-127 | Use isolated short fixture paths, existing AGCAT root, fresh empty recovery base and child-only environment. No live providers. |
 | D-NQ-128 | Compare individual failures with historical evidence. Report 36 recovery cases, W6, PKI prerequisites, tc4 and new or unexplained failures separately. Preserve actual exits. |
 | D-NQ-129 | Keep #105 in Draft pending evidence review and a separate operator decision. No approval to merge or run native qualification. |
+
+## 16 December 2026 · D-NQ-130–137
+
+| ID | Decision |
+|---|---|
+| D-NQ-130 | Authorize [E4 FIX-04](TB-E4-SYN-01-FIX-04.md) on local 0c6d6ac. Synthetic model and trace validator only. |
+| D-NQ-131 | Unknown history independently blocks a new session and further starts. Preserve the first closure diagnostic. |
+| D-NQ-132 | A subsequent restart, fresh consent or resolution of other obligations cannot restore lost history. Keep cumulative creation count unknown without trusted reconstruction. |
+| D-NQ-133 | Accept AttemptOutcomeUnknown only for a matching actual restart, epoch, interrupted attempt and eligible phase. Preserve exactly-once Job termination outside that exception. |
+| D-NQ-134 | Derive and enforce recovery obligations throughout the trace. Require the correct kind, originating cause and resolution evidence before allowing affected transitions. |
+| D-NQ-135 | Independently verify retry permit generation at issuance and consumption against the session and measurement. |
+| D-NQ-136 | Preserve all 44 tests and previous mutation controls. Explain any observable changes and re-evaluate surviving mutants if assumptions change. |
+| D-NQ-137 | Require independent synthetic delta review. No expansion into P10, production, native execution or TPM. |
 
 ## Delivery sequence
 

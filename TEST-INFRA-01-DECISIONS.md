@@ -1,6 +1,6 @@
 # TEST-INFRA-01 • Approved decisions for PKG-1
 
-**15 December · FIX-05 at 05ef033 awaits independent review.** PKG-2 scope approved. Publication, adoption and FULL remain blocked.
+**16 December · Independent FIX-05 review on 05ef033 found two blockers. [FIX-06](TEST-INFRA-PKG-1-FIX-06.md) authorized for Claude B.** Publication, adoption, PKG-2 integration and runner FULL remain on hold.
 
 | ID | Decision |
 |---|---|
@@ -105,6 +105,18 @@ Static PKG-2 scoping is approved. No PKG-2 implementation, schema release or oth
 | D-TI-75 | Prepare data for baselines and known failures. Defer management to PKG-3. |
 | D-TI-76 | Exclude automatic retention, Python, W6 and FULL from the first scope. Preserve the existing evidence. |
 | D-TI-77 | Require a positive independent FIX-05 review before integration. No PKG-2 execution assignment or product adoption is implied. |
+
+## 16 December 2026 · D-TI-78–84
+
+| ID | Decision |
+|---|---|
+| D-TI-78 | Authorize [FIX-06](TEST-INFRA-PKG-1-FIX-06.md) on local 05ef033. Limit implementation to tools/testinfra/ and synthetic Node tests. |
+| D-TI-79 | Validate exact probe and root names, string types, cardinality and uniqueness. Compare elements directly without concatenation or coercion. |
+| D-TI-80 | Require every expected captured log at seal time, including empty logs. Reject missing or substituted bytes before manifest publication. |
+| D-TI-81 | Accept Q-1 through Q-3. Correct the unknown group description in the new report. Preserve EMANIFEST_BINDING and the valid not_acquired / free race. |
+| D-TI-82 | Preserve all 243 existing tests and assertions unchanged. |
+| D-TI-83 | Require targeted RED/GREEN evidence and a boundary matrix with independent verification after fault injection ends. |
+| D-TI-84 | Require positive independent FIX-06 review covering the remaining FIX-05 findings before publication, adoption or PKG-2 integration. This is the follow-up gate to D-TI-77. No automatic release. |
 
 ## Deferred decisions
 
