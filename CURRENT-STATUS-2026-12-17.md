@@ -1,17 +1,17 @@
 # Stan projektu · 17 grudnia 2026
 
-**TEST-INFRA PKG-1 zaliczył niezależną recenzję pilotażu P0–P2.** Potwierdzono 7/7 zgodnych par na `fb844b4`. Decyzja o merge czeka na ocenę zgłoszenia `critical` z audytu zależności UI. [PR #106](https://github.com/radekgosciniak/AI-Development-Team/pull/106) jest otwarty jako Draft do `4ca6728`. Zlecenia [P0–P2](TEST-INFRA-PKG-1-PILOT-01.md) i [dokończenia P2](TEST-INFRA-PKG-1-PILOT-01-P2-RESUME.md) zapisują zatwierdzony zakres.
+**TEST-INFRA PKG-1 zaliczył niezależną recenzję pilotażu P0–P2.** Potwierdzono 7/7 zgodnych par na `fb844b4`. Audyt zależności jest zakończony. Decyzja o merge należy do operatora. [PR #106](https://github.com/radekgosciniak/AI-Development-Team/pull/106) jest otwarty jako Draft do `4ca6728`. Zlecenia [P0–P2](TEST-INFRA-PKG-1-PILOT-01.md) i [dokończenia P2](TEST-INFRA-PKG-1-PILOT-01-P2-RESUME.md) zapisują zatwierdzony zakres.
 
 | Obszar | Stan | Następny krok |
 |---|---|---|
-| TEST-INFRA PKG-1 | FIX-07 i pilotaż P0–P2 po niezależnym PASS. PR #106 pozostaje Draftem. | Ustalić pakiet, wersję, identyfikator zgłoszenia i zakres ryzyka. Potem decyzja operatora o merge. |
+| TEST-INFRA PKG-1 | FIX-07 i pilotaż P0–P2 po niezależnym PASS. PR #106 pozostaje Draftem. | Podjąć decyzję o merge. Aktualizację Vite zaplanować osobno. |
 | TEST-INFRA PKG-2 | Skorygowany projekt gotowy do decyzji. | Rozpatrzyć D-P2-01–15. Integracja z PKG-1 wymaga osobnego zatwierdzenia. [Projekt](TEST-INFRA-PKG-2-DESIGN-FIX-01.md) |
 | PS-1 | PR #105 zmergowany i niezależnie zweryfikowany w zakresie syntetycznym. | Bazą produktu pozostaje `4ca6728`. |
 | NQ-RETRY-01 | FIX-01 na `fd5f89f7` czeka na pełny niezależny werdykt. | Domknąć recenzję modelu i decyzję o kolejności zdarzeń M12. Integracja produkcyjna pozostaje otwarta. [FIX-01](NQ-RETRY-01-FIX-01.md) |
 | Trust Broker E4 | FIX-04 BLOCKED. Niezależna analiza walidatora gotowa. | Rozstrzygnąć proponowany zakres FIX-05 przed implementacją. [Analiza](TB-E4-VALIDATOR-DESIGN-REVIEW-01.md) |
 | PS-3 | Aneks PS3-0b gotowy. | Rozstrzygnąć Q-1–Q-10, w tym moment skuteczności odwołania i synchronizację z E4, przed PS3-SYN-01. [Aneks](PS3-0b.md) |
 
-Najbliższa decyzja dotyczy merge PR #106 po ocenie ryzyka zależności. Ścieżka do pierwszego autoryzowanego zadania Claude w Command Center nadal prowadzi przez rozwiązanie B3.1, domknięcie architektury E4 i PS-3, Stage C oraz kwalifikację natywną. Integracja NQ-2/3 pozostaje wstrzymana, a AUTH-NQ-A–H pozostają zamknięte.
+Najbliższa decyzja dotyczy merge PR #106 po zakończonym audycie zależności. Ścieżka do pierwszego autoryzowanego zadania Claude w Command Center nadal prowadzi przez rozwiązanie B3.1, domknięcie architektury E4 i PS-3, Stage C oraz kwalifikację natywną. Integracja NQ-2/3 pozostaje wstrzymana, a AUTH-NQ-A–H pozostają zamknięte.
 
 ## Dowody pilotażu
 
@@ -20,3 +20,5 @@ Raport P1 SHA-256 `65cd2e86781c22bda070bf5318614aea151385a767f6044e9befba58381cd
 Aneks P2 SHA-256 `c537e4623f815ffec5871261b970273abb1b9809c6631b56a43731acf1cc29b8`. Weryfikacja sum uzgodniła 53/53 wpisy manifestu P2. Liczby testów i wyniki przebiegów pochodzą z raportu Claude B. P3, FULL, merge i wdrożenie PKG-2 pozostają poza aktualną zgodą.
 
 Niezależna recenzja pilotażu SHA-256 `ae1c6f0367dc1140ff688d0989da3fe6d8afc19fd125908f31a85787cf40b899`. Werdykt PASS. Dowody pierwotne 72/72 i P2 53/53 zgodne. Podsumowanie instalacji pokazuje dwa zgłoszenia, w tym jedno `critical`. Pakiet, wersja i identyfikator zgłoszenia pozostają nieustalone w przekazanych dowodach.
+
+Audyt zależności SHA-256 `3113524e882305c10fde82ad8333e13d81ff7baea95e93be0290103f4ec5dbd7`. Wersja Vite 7.3.5 jest taka sama na main i w PR #106. [GHSA-p4f5-76q4-ffq7](https://github.com/advisories/GHSA-p4f5-76q4-ffq7) dotyczy serwera deweloperskiego wystawionego do sieci. Poprawiona wersja linii 7 to 7.3.8. Audyt rekomenduje osobną aktualizację. Zgoda na merge pozostaje do decyzji operatora.
