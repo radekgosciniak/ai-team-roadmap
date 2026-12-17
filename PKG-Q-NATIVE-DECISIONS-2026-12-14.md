@@ -343,6 +343,10 @@ PS3-D01 through PS3-D14 are endorsed as design direction only, subject to [indep
 |---|---|
 | D-NQ-160 | Authorize Claude C to prepare [PS3-0b](PS3-0b.md), a versioned design annex addressing the independent review, Q-1–Q-10 and all 26 timelines. The earlier direction remains provisional where challenged. The operator has not decided the ten answers or authorized implementation, fencing, native probes or changes to E4. |
 
+## PS3-SYN-01 operator decision
+
+**PS3-SYN-01 scope approved.** Q-1–Q-10 are endorsed as conditional design direction for the model. The real-time requirement remains zero entries into process creation after effective revocation (ΔC=0). Variant H is a comparison case, with RC-1 disclosed and scored against that same requirement. No native or production adoption follows from this approval. [Assignment](PS3-SYN-01.md).
+
 ## Delivery sequence
 
 1. **NQ-1** binds the disclosed session to native consent and isolated child environments. Review launch invariants and the delta independently.

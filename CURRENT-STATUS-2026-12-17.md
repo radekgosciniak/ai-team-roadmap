@@ -9,7 +9,7 @@
 | PS-1 | PR #105 zmergowany i niezależnie zweryfikowany w zakresie syntetycznym. | Merge PS-1 to `4ca6728`. Aktualny main po PR #106 to `cc3c8f6`. |
 | NQ-RETRY-01 | FIX-01 na `fd5f89f7` czeka na pełny niezależny werdykt. | Domknąć recenzję modelu i decyzję o kolejności zdarzeń M12. Integracja produkcyjna pozostaje otwarta. [FIX-01](NQ-RETRY-01-FIX-01.md) |
 | Trust Broker E4 | FIX-04 BLOCKED. Niezależna analiza walidatora gotowa. | Rozstrzygnąć proponowany zakres FIX-05 przed implementacją. [Analiza](TB-E4-VALIDATOR-DESIGN-REVIEW-01.md) |
-| PS-3 | Aneks PS3-0b gotowy. | Rozstrzygnąć Q-1–Q-10, w tym moment skuteczności odwołania i synchronizację z E4, przed PS3-SYN-01. [Aneks](PS3-0b.md) |
+| PS-3 | Kontrakt zrecenzowany. Zatwierdzono porównanie wariantów w modelu. | Claude A przygotowuje [PS3-SYN-01](PS3-SYN-01.md). Kryterium odbioru to ΔC=0 po skutecznym odwołaniu. |
 
 Najbliższy krok po stronie TEST-INFRA to osobna aktualizacja Vite. Ścieżka do pierwszego autoryzowanego zadania Claude w Command Center nadal prowadzi przez rozwiązanie B3.1, domknięcie architektury E4 i PS-3, Stage C oraz kwalifikację natywną. Integracja NQ-2/3 pozostaje wstrzymana, a AUTH-NQ-A–H pozostają zamknięte.
 
@@ -25,8 +25,10 @@ Audyt zależności SHA-256 `3113524e882305c10fde82ad8333e13d81ff7baea95e93be0290
 
 ## Następna runda równoległa
 
-[Zadania Claude A, B i C](NEXT-WORK-2026-12-17.md). A przygotowuje kontrakt PS-3, C wdraża zatwierdzoną poprawkę syntetycznego walidatora E4, a B może już przygotować aktualizację Vite w osobnej gałęzi.
+[Zadania Claude A, B i C](NEXT-WORK-2026-12-17.md). A przygotowuje zatwierdzony model PS3-SYN-01, C wdraża zatwierdzoną poprawkę syntetycznego walidatora E4, a B może już przygotować aktualizację Vite w osobnej gałęzi.
 
 Raport merge PR #106 SHA-256 `3afa69a3746b5a4c5f2ef6431c514ede91c6b7867005d70216c3c558dd92e848`. GitHub potwierdza merge i aktualny main `cc3c8f69122a4ac8964511333cf02845ca6dcfe2`. Niezależna kontrola potwierdziła całe drzewo, zakres zmian i zachowanie gałęzi źródłowej.
 
 Raport niezależny TEST-INFRA-PKG-1-POST-MERGE-VERIFY-01-CODEX.md, SHA-256 `6de6e56aaca60544c9f11b7c89abf5e3dfecee2a0825ea8ae3827411e5a0a055`. Werdykt PASS. 1769/1769 wpisów drzewa, 63 dodane ścieżki, 1 zmieniona ścieżka i 8/8 sum dowodów. Weryfikacja nie obejmowała ponownego wykonania testów.
+
+[Mapa przypiętych repozytoriów referencyjnych](EXTERNAL-REPOSITORIES-ADOPTION-MAP.md) pozostaje wspólnym wejściem projektowym. Każde zlecenie wskazuje wzorce, które warto porównać, a raport powinien podać konkretną rewizję, źródło i granice zastosowania.
