@@ -1,6 +1,6 @@
 # TEST-INFRA-01 • Approved decisions for PKG-1
 
-**PKG-1 FIX-07 passed independent re-review at fb844b4.** D-TI-84 and D-TI-92 closed for this candidate. [PR #106](https://github.com/radekgosciniak/AI-Development-Team/pull/106) merged at `cc3c8f6`. [P0–P2 pilot passed independent review with seven matching pairs](CURRENT-STATUS-2026-12-17.md). The dependency audit is complete. Vite 7.3.5 is already present on main and unchanged by PR #106. [The operator authorized a standard merge commit](TEST-INFRA-PKG-1-MERGE-01.md). [Independent post-merge verification pending](TEST-INFRA-PKG-1-POST-MERGE-VERIFY-01.md). P3, PKG-2 integration and runner FULL remain on hold.
+**PKG-1 FIX-07 passed independent re-review at fb844b4.** D-TI-84 and D-TI-92 closed for this candidate. [PR #106](https://github.com/radekgosciniak/AI-Development-Team/pull/106) merged at `cc3c8f6`. [P0–P2 pilot passed independent review with seven matching pairs](CURRENT-STATUS-2026-12-17.md). The dependency audit is complete. Vite 7.3.5 is already present on main and unchanged by PR #106. [The operator authorized a standard merge commit](TEST-INFRA-PKG-1-MERGE-01.md). Independent post-merge verification passed. [Evidence summary](CURRENT-STATUS-2026-12-17.md). [Separate Vite update can begin](NEXT-WORK-2026-12-17.md). P3, PKG-2 integration and runner FULL remain on hold.
 
 | ID | Decision |
 |---|---|
