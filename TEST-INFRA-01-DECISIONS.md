@@ -1,6 +1,6 @@
 # TEST-INFRA-01 • Approved decisions for PKG-1
 
-**PKG-1 FIX-07 passed independent re-review at fb844b4.** D-TI-84 and D-TI-92 closed for this candidate. [Draft PR #106](https://github.com/radekgosciniak/AI-Development-Team/pull/106) published. [P0–P2 pilot passed independent review with seven matching pairs](CURRENT-STATUS-2026-12-17.md). The dependency audit is complete. Vite 7.3.5 is already present on main and unchanged by PR #106. The operator merge decision is pending. P3, merge, PKG-2 integration and runner FULL remain on hold.
+**PKG-1 FIX-07 passed independent re-review at fb844b4.** D-TI-84 and D-TI-92 closed for this candidate. [Draft PR #106](https://github.com/radekgosciniak/AI-Development-Team/pull/106) published. [P0–P2 pilot passed independent review with seven matching pairs](CURRENT-STATUS-2026-12-17.md). The dependency audit is complete. Vite 7.3.5 is already present on main and unchanged by PR #106. [The operator authorized a standard merge commit](TEST-INFRA-PKG-1-MERGE-01.md). Execution pending. P3, merge, PKG-2 integration and runner FULL remain on hold.
 
 | ID | Decision |
 |---|---|
@@ -158,6 +158,8 @@ Static PKG-2 scoping is approved. No PKG-2 implementation, schema release or oth
 | D-TI-96 | Authorize Claude B to execute [P0–P2](TEST-INFRA-PKG-1-PILOT-01.md) on `fb844b40baddfe2e172990a1df4654c28125a997` with [PR #106](https://github.com/radekgosciniak/AI-Development-Team/pull/106) remaining Draft. Require paired direct and runner runs, independently verifiable evidence and at least five measured pairs. P3 rust.recovery, FULL, merge and PKG-2 remain outside this authorization. |
 
 | D-TI-97 | Authorize [P2 resumption](TEST-INFRA-PKG-1-PILOT-01-P2-RESUME.md) on `fb844b40baddfe2e172990a1df4654c28125a997`. Allow one `npm ci` using the existing lockfile and one `npm run build` in the candidate worktree's UI to provide node_modules and dist. Complete only cases 4–7. Retain the three measured P1 pairs and D-TI-96 criteria. |
+
+| D-TI-98 | Accept the independent P0–P2 pilot verdict and authorize [merge of PR #106](TEST-INFRA-PKG-1-MERGE-01.md) only from `fb844b40baddfe2e172990a1df4654c28125a997` into `4ca6728cdd969244af12cd89c250b0352c14114c` with an ordinary two-parent merge commit. The Vite update remains separate. |
 
 ## Deferred decisions
 
