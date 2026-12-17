@@ -1,6 +1,6 @@
 # TEST-INFRA-01 • Approved decisions for PKG-1
 
-**PKG-1 FIX-07 passed independent re-review at fb844b4.** D-TI-84 and D-TI-92 closed for this candidate. [Draft PR #106](https://github.com/radekgosciniak/AI-Development-Team/pull/106) published. [P0–P2 pilot submitted with seven measured pairs](CURRENT-STATUS-2026-12-17.md). Independent pilot verdict pending. P3, merge, PKG-2 integration and runner FULL remain on hold.
+**PKG-1 FIX-07 passed independent re-review at fb844b4.** D-TI-84 and D-TI-92 closed for this candidate. [Draft PR #106](https://github.com/radekgosciniak/AI-Development-Team/pull/106) published. [P0–P2 pilot passed independent review with seven matching pairs](CURRENT-STATUS-2026-12-17.md). The reviewer recommends holding merge pending assessment of the critical dependency audit finding or explicit operator acceptance. P3, merge, PKG-2 integration and runner FULL remain on hold.
 
 | ID | Decision |
 |---|---|
