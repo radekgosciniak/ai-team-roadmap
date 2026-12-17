@@ -1,6 +1,6 @@
 # TEST-INFRA-01 • Approved decisions for PKG-1
 
-**PKG-1 FIX-07 passed independent re-review at fb844b4.** D-TI-84 and D-TI-92 closed for this candidate. [Draft PR publication authorized](TEST-INFRA-PKG-1-PUBLICATION-01.md). Pilot, merge, integration and runner FULL remain on hold.
+**PKG-1 FIX-07 passed independent re-review at fb844b4.** D-TI-84 and D-TI-92 closed for this candidate. [Draft PR #106](https://github.com/radekgosciniak/AI-Development-Team/pull/106) published. [P0–P2 pilot authorized](TEST-INFRA-PKG-1-PILOT-01.md). P3, merge, PKG-2 integration and runner FULL remain on hold.
 
 | ID | Decision |
 |---|---|
@@ -150,6 +150,12 @@ Static PKG-2 scoping is approved. No PKG-2 implementation, schema release or oth
 |---|---|
 | D-TI-94 | Accept the independent D-TI-90 re-review for `fb844b40baddfe2e172990a1df4654c28125a997`. Close D-TI-84 and D-TI-92 for that exact candidate. Re-review SHA-256 `5632a43d2e171795d82d7d1483691a304812fd2b38d1e25dcf44f937ed225e9b`. |
 | D-TI-95 | Authorize Claude B to push only `fb844b40baddfe2e172990a1df4654c28125a997` on `feat/test-infra-pkg1` and open one Draft PR to `main` in the private product repository after refreshing the remote base and confirming no drift. Follow [the publication assignment](TEST-INFRA-PKG-1-PUBLICATION-01.md). Pilot, merge and PKG-2 implementation require separate authorization. |
+
+## Controlled PKG-1 pilot
+
+| ID | Decision |
+|---|---|
+| D-TI-96 | Authorize Claude B to execute [P0–P2](TEST-INFRA-PKG-1-PILOT-01.md) on `fb844b40baddfe2e172990a1df4654c28125a997` with [PR #106](https://github.com/radekgosciniak/AI-Development-Team/pull/106) remaining Draft. Require paired direct and runner runs, independently verifiable evidence and at least five measured pairs. P3 rust.recovery, FULL, merge and PKG-2 remain outside this authorization. |
 
 ## Deferred decisions
 
