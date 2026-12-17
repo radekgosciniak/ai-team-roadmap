@@ -157,6 +157,8 @@ Static PKG-2 scoping is approved. No PKG-2 implementation, schema release or oth
 |---|---|
 | D-TI-96 | Authorize Claude B to execute [P0–P2](TEST-INFRA-PKG-1-PILOT-01.md) on `fb844b40baddfe2e172990a1df4654c28125a997` with [PR #106](https://github.com/radekgosciniak/AI-Development-Team/pull/106) remaining Draft. Require paired direct and runner runs, independently verifiable evidence and at least five measured pairs. P3 rust.recovery, FULL, merge and PKG-2 remain outside this authorization. |
 
+| D-TI-97 | Authorize [P2 resumption](TEST-INFRA-PKG-1-PILOT-01-P2-RESUME.md) on `fb844b40baddfe2e172990a1df4654c28125a997`. Allow one `npm ci` using the existing lockfile and one `npm run build` in the candidate worktree's UI to provide node_modules and dist. Complete only cases 4–7. Retain the three measured P1 pairs and D-TI-96 criteria. |
+
 ## Deferred decisions
 
 D-TI-02–04 and D-TI-07–17 remain open only where not resolved by the later scope decisions. PKG-1 does not authorize PKG-2+, a formal schema release, automatic failure reclassification, baseline management, PKI generation, a collector run, retention cleanup or GUI work. The original FULL approval requirement remains in force. Until the authorization mechanism is settled, keep FULL disabled in the runner if authorization cannot be established.
