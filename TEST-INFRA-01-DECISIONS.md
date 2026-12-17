@@ -1,6 +1,6 @@
 # TEST-INFRA-01 • Approved decisions for PKG-1
 
-**16 December · FIX-06 HOLD at 318fdce.** [Codex A · state matrix](TEST-INFRA-PKG-1-STATE-MATRIX-01.md) available. [PKG-2 review](TEST-INFRA-PKG-2-DESIGN-01-INDEPENDENT-REVIEW.md) requires changes. [Design correction](TEST-INFRA-PKG-2-DESIGN-FIX-01.md) assigned to Claude B after E4 analysis. D-P2-01–15 remain proposals. No publication, adoption, integration or runner FULL.
+**PKG-1 FIX-07 passed independent re-review at fb844b4.** D-TI-84 and D-TI-92 closed for this candidate. [Draft PR publication authorized](TEST-INFRA-PKG-1-PUBLICATION-01.md). Pilot, merge, integration and runner FULL remain on hold.
 
 | ID | Decision |
 |---|---|
@@ -143,6 +143,13 @@ Static PKG-2 scoping is approved. No PKG-2 implementation, schema release or oth
 | ID | Decision |
 |---|---|
 | D-TI-93 | Authorize Claude B to prepare [TEST-INFRA-PKG-2-DESIGN-FIX-01](TEST-INFRA-PKG-2-DESIGN-FIX-01.md) after the E4 validator analysis. Address all three P1 and nine P2 findings, V-1–V-4 and the 15 pending operator decisions on paper. No implementation or change to the FIX-07 handoff and review requirements. |
+
+## FIX-07 acceptance and Draft PR authorization
+
+| ID | Decision |
+|---|---|
+| D-TI-94 | Accept the independent D-TI-90 re-review for `fb844b40baddfe2e172990a1df4654c28125a997`. Close D-TI-84 and D-TI-92 for that exact candidate. Re-review SHA-256 `5632a43d2e171795d82d7d1483691a304812fd2b38d1e25dcf44f937ed225e9b`. |
+| D-TI-95 | Authorize Claude B to push only `fb844b40baddfe2e172990a1df4654c28125a997` on `feat/test-infra-pkg1` and open one Draft PR to `main` in the private product repository after refreshing the remote base and confirming no drift. Follow [the publication assignment](TEST-INFRA-PKG-1-PUBLICATION-01.md). Pilot, merge and PKG-2 implementation require separate authorization. |
 
 ## Deferred decisions
 
