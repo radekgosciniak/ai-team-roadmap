@@ -347,6 +347,24 @@ PS3-D01 through PS3-D14 are endorsed as design direction only, subject to [indep
 
 **PS3-SYN-01 scope approved.** Q-1–Q-10 are endorsed as conditional design direction for the model. The real-time requirement remains zero entries into process creation after effective revocation (ΔC=0). Variant H is a comparison case, with RC-1 disclosed and scored against that same requirement. No native or production adoption follows from this approval. [Assignment](PS3-SYN-01.md).
 
+## 19 December 2026 · D-NQ-169–179
+
+Round 1 of the plan after `1499884`, coordinated by a Claude session in the operator's absence. Operator decisions recorded locally in `reports/COORD/DECISIONS-2026-12-19.md`. B3.1 remains open. AUTH-NQ-A–H remain closed. No native operation, TPM or P10 is authorized by these entries.
+
+| ID | Decision |
+|---|---|
+| D-NQ-169 | D-NQ-42 is to be satisfied through B1: the PS-2 trusted creator and its receipt must establish both the actual provenance and the continuous protection of the installation. Until independently reviewed creator evidence exists, this condition stays open. |
+| D-NQ-170 | The D-NQ-45 gate is full B3.1 closure plus independent verification (consistent with D-NQ-55 and D-NQ-143). The PS-1-only gate in NQ-1-B3-ARCH-01 §7 is superseded. Synthetic NQ-2/3 design may continue. |
+| D-NQ-171 | For B3.1, AUTH-NQ-H covers only probes V-1–V-3. Native evidence A-1, A-2, A-4, A-5 (PS-3-ARCH-01 §5) and P10 require a separate, described authorization in the same test environment, without provider execution or TPM. None is granted. |
+| D-NQ-172 | B3.1-track deliverables keep the Codex reviewers assigned by the plan (E4 → Codex A, PS3-SYN-01 → Codex B). Reviews by Claude subagents are additional evidence. For Vite and PKG-W/A they are accepted as preliminary reviews. |
+| D-NQ-173 | Resolve PS2-D01–D03 first, then assign PS-2-SYN-01 with a security reviewer from a different session. |
+| D-NQ-174 | Commission a documentation-only study of the W-10 freshness source: TPM (variant C) versus an independent registry (variant D). No TPM use. The choice precedes synthetic PS-3 step S-6. |
+| D-NQ-175 | P-10 (laboratory profile for AUTH-NQ-C instead of full B3.1): not now. Revisit after step S-8 with the exact list of conditions it would leave open. |
+| D-NQ-176 | P-04 resolved: the observable event order in the retry attempt journal (M12) is part of the retry contract, canonical variant (a), permit invalidation before session close. Next: full Codex A verdict on NQ-RETRY-01-FIX-01, then the D-NQ-123 package. |
+| D-NQ-177 | PS-3: revocation "confirmation" means a durable write, not the requester's acknowledgement. The gate variant choice compares the physical C/S/W/T trace and the revoker's busy cost, not the strict failure count alone. T=0 after CancelSession/WithdrawConsent in V0/VM and the B-09 branch "T=1 after evidence in a new epoch" move to PS3-SYN-02. |
+| D-NQ-178 | TB-E4-SYN-01-FIX-05: accept U-1–U-4 of the delta review. U-1 (grammar check in the shared `check_trace` for the 48 existing tests) is an authorized tightening, not a relaxation. The trace-inferred Init contract is recorded as limit L-05. |
+| D-NQ-179 | PS3-SYN-01-FIX-01-COORD (`2446a1a`) and TB-E4-SYN-01-FIX-06-COORD (`c87f201`) were produced by coordinator subagents on copies of the candidates. They are proposals that Claude A and Claude C may adopt by cherry-pick or replace with their own fix. Codex reviews still apply. |
+
 ## Delivery sequence
 
 1. **NQ-1** binds the disclosed session to native consent and isolated child environments. Review launch invariants and the delta independently.
