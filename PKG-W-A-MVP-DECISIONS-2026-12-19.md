@@ -40,3 +40,18 @@
 | DA-09 | 55 | kwalifikacja eksportu recenzji | (a) `ReviewExport`, gitdir 3a | zgoda |
 | DA-10 | 56 | inna wersja Git | 3a + ścisłe 3b, 3c ta sama wersja | zgoda |
 | DA-11 | 57 | raport za duży | `report.state = refused` | zgoda |
+
+## Runda 3 · decyzje wdrożeniowe (D-MVP-58–63)
+
+Plan implementacji PKG-W-A-IMPL-PLAN-01-FIX-01. Recenzje subagentów Claude są wstępne według DECYZJA-01. Żadna decyzja nie autoryzuje realnego zapisu (D-MVP-34) ani działań natywnych.
+
+| D-MVP | Rozstrzygnięcie |
+|---|---|
+| 58 | Plan implementacji i PKGI-Q-01..13 według rekomendacji. D-1 (runner przyjmuje tylko `&GitOp`) przed S2, D-2..D-7 jako kryteria testów. |
+| 59 | S0+S1: B w stanie `secured` tylko jako `git bundle`. Dla `quarantined` obowiązuje wyjątek FR-W-P3-01. |
+| 60 | PKG-U/PKG-F: testy, które dziś przypinają brak podłączenia PKG-W i v3 do IPC i `Store`, zostają bez zmian. Plan PKG-U zawiera jawny krok „wycofanie testów wykluczenia” jako wyjątek zatwierdzany przez operatora, z listą testów i testami zastępczymi. Bez tej zgody PKG-U nie podłącza PKG-W. |
+| 61 | S2: `FETCH_BUNDLE_LIMIT = 5` (PKGI-Q-01: najmniejszy limit bez porażki w ≥30 powtórzeniach, ≤8). Git na hoście 2.49.0 → ≥2.49.1/2.50.1, do wykonania przez operatora, potem powtórzenie INTEGRATION S2. Bez `transfer.bundleURI`. |
+| 62 | S3: errata planu — termin `project_folders::` (0 testów) zastąpiony `execution_workspace::it_normalize_tests`. Limity gitdir 100 000 wpisów, 2 GiB łącznie, 2 GiB na plik, ścieżka 259 jako startowe (addendum DW-10). Create odmawia, gdy ścieżka gitdir + 80 > 259. R-01 bez deklaracji weryfikacji natywnej do testu z uprawnieniem do symlinków. Skan drzewa przed każdym wywołaniem Git (G-01 krok 1) wiążący od S4. |
+| 63 | S4: R-17 po fetch do gitdir backendu (errata projektu). Limity rozmiaru drzewa sprawdzane przed checkout przez `ls-tree -r -l -z` w S5. `sourceRootDigest` tymczasowo z digestu ścieżki, do powiązania z `rootDigest` w wycinku admit/bind. `.trash` obowiązkowe w ścieżce D. |
+
+Stan wycinków: S0, S1, S2 (+FIX-01), S3 (+FIX-01), S4 (+FIX-01) — PASS WITH NOTES w recenzjach wstępnych, 0 P1/P2. Ostatnia baza `feat/pkgw-s4` @ `4cf410c`: FAST 157/0, INTEGRATION 95/0/1. S5 w toku.
