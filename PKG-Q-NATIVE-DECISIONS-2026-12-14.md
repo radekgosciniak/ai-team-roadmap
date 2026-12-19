@@ -365,6 +365,20 @@ Round 1 of the plan after `1499884`, coordinated by a Claude session in the oper
 | D-NQ-178 | TB-E4-SYN-01-FIX-05: accept U-1–U-4 of the delta review. U-1 (grammar check in the shared `check_trace` for the 48 existing tests) is an authorized tightening, not a relaxation. The trace-inferred Init contract is recorded as limit L-05. |
 | D-NQ-179 | PS3-SYN-01-FIX-01-COORD (`2446a1a`) and TB-E4-SYN-01-FIX-06-COORD (`c87f201`) were produced by coordinator subagents on copies of the candidates. They are proposals that Claude A and Claude C may adopt by cherry-pick or replace with their own fix. Codex reviews still apply. |
 
+## 19 December 2026 (afternoon) · D-NQ-180–186
+
+| ID | Decision |
+|---|---|
+| D-NQ-180 | W-10 scope (b): physical machines, trusted-side restore and disk clone. VM launches are unsupported. |
+| D-NQ-181 | Freshness provider C (TPM NV) is the only profile provider. D-remote is an undeployed fallback (D-NQ-70). D-local is rejected as an anchor. Native evidence W10-N1…N5 comes later; if T cannot create the index without TPM Clear, D-remote applies after the operator accepts no offline launches. |
+| D-NQ-182 | W-10 closure criterion = detection of a restore (not prevention). |
+| D-NQ-183 | S-6 models three providers synthetically: C, D-local (negative test) and D-remote (delay/partition). |
+| D-NQ-184 | After anchor loss: only admin re-registration with a new epoch; never initialization from a copy; no automatic C ↔ D-remote switching. |
+| D-NQ-185 | E4 initial contract: target is an explicit contract passed by the tests (Claude C, after Codex A reviews FIX-05+FIX-06); until then L-05 stays an explicit limit. |
+| D-NQ-186 | NQ-RETRY-01: the coordinator FIX loop (FIX-02..04-COORD, branch `fix/nq-retry-01-fix-02-coord` @ `b21ada96`) is stopped. All broker P1 are closed per Codex A; the validator still accepts 122/354 (34.5%) invalid trace variants (P2-2b). Claude A redesigns the validator in round 3, spec first (full phase grammar for attempt, session and Job), acceptance = audit04 measurement with 0 accepted invalid variants or an explicit list of equivalent exceptions, then Codex A review. D-NQ-123 stays blocked. |
+
+These decisions authorize no native action, TPM operation or P10.
+
 ## Delivery sequence
 
 1. **NQ-1** binds the disclosed session to native consent and isolated child environments. Review launch invariants and the delta independently.

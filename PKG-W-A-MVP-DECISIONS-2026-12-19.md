@@ -1,0 +1,42 @@
+# PKG-W / PKG-A · decyzje D-MVP-29–57 · 19 grudnia 2026
+
+**Zatwierdzone przez operatora 19 grudnia 2026** (DECYZJA-12 koordynatora rund 1–2). Podstawa:
+
+* projekty `PKG-W-DESIGN-01` i `PKG-A-DESIGN-01` po dwóch deltach (FIX-01, FIX-02): `PKG-W-DESIGN-01-FIX-02.md` `82281f20350f6923f388fde9e555befd1ea22576609524c77b5d22b41a6e0649`, `PKG-A-DESIGN-01-FIX-02.md` `5b92fb35bb03630617bf3d2cdaa6182fff711534f149a8cdcc56ab22b6e33811`;
+* recenzja delta subagenta Claude (nie Codexa): oba PASS WITH NOTES, 0 P1 / 0 P2 / 10 P3, `0392ea19904f956e96101b9179ffba9b47d9b56f5d6d6e69124f5e2dd95f6664`.
+
+24 decyzje zatwierdzone zgodnie z rekomendacją. DW-09, DW-12 (a), DW-18, DA-01 i DA-06 zatwierdzone z warunkami recenzenta (kolumna „Stanowisko”). Pozostałe uwagi P3 (FR-W-P3-04, FR-W-P3-06, FR-A-P3-04) są kryteriami testów implementacji.
+
+**Nie autoryzują** implementacji z realnym zapisem (D-MVP-34 blokuje do kwalifikacji natywnej) ani działań natywnych. Odblokowują syntetyczny plan implementacji PKG-W/PKG-A.
+
+| ID | D-MVP | Temat | Rekomendacja FIX-02 | Stanowisko |
+|---|---|---|---|---|
+| DW-01 | 29 | rodzaj worktree | A′ + G-01…G-06 | zgoda |
+| DW-02 | 30 | protokół v3 | `round`, `expectedHead`, `gitdirDigest` | zgoda |
+| DW-03 | 31 | lokalizacja katalogów | dwa katalogi w `<app_data>` | zgoda |
+| DW-04 | 32 | agent bez Git | „nie przyznano” | zgoda |
+| DW-05 | 33 | scope jako wskazówka | bez zmian | zgoda |
+| DW-06 | 34 | `IsolatedWorktree` i kwalifikacja natywna | predykat FIX-01 §3.1 | zgoda |
+| DW-07 | 35 | `network=false` | „nie przyznano” | zgoda |
+| DW-08 | 36 | treść okna zgody | minimum FIX-01 §7 | zgoda |
+| DW-09 | 37 | blokady i limity czasu | guard tylko `fetch`, blokada magazynu | zgoda z warunkiem: całkowity porządek blokad (FR-A-P3-03) |
+| DW-10 | 38 | limity rozmiaru | 20 000 / 1 GiB / 100 MiB / 2 GiB | zgoda |
+| DW-11 | 39 | próg `stale` | 7 dni, nakładka | zgoda |
+| DW-12 | 40 | usuwanie `quarantined`/`dirty` | (a) Z-2′ | zgoda z warunkiem: 𝕋 (lub `Cancel`) i archiwum po `.trash` (FR-W-P3-01/02) |
+| DW-13 | 49 | ścieżka D w MVP | `pristine` + `secured` przy 𝕋 | zgoda |
+| DW-14 | 50 | `conflict`/`merged` | poza MVP | zgoda |
+| DW-15 | 51 | rundy korekty | ten sam workspace, `Implementing(r+1)` | zgoda |
+| DW-16 | 52 | pliki ignorowane | (a) pełny przegląd | zgoda |
+| DW-17 | 53 | LFS / symlink / submoduł | odmowa przy create | zgoda |
+| DW-18 | 54 | minimalna wersja Git | `--attr-source`, `--no-auto-maintenance` | zgoda z warunkiem: G-05 obejmuje `usr\bin` / instalacja niezapisywalna (FR-W-P3-03) |
+| DA-01 | 41 | źródło raportu | (a) NQ-2; (b) w ramach A | zgoda z warunkiem: kolizja `reportPath`, kolejność przy awarii (FR-A-P3-01/02) |
+| DA-02 | 42 | magazyn i pojemność | 256 / 2 GiB, rezerwacje | zgoda |
+| DA-03 | 43 | wiązanie w brokerze | `EvidenceRef`, klucz deterministyczny | zgoda |
+| DA-04 | 44 | autor, brak podpisu | `--no-gpg-sign` | zgoda |
+| DA-05 | 45 | limity diffu | 500 / 4 MiB / 1000 | zgoda |
+| DA-06 | 46 | retencja | 30 dni od 𝕋 | zgoda z warunkiem: ścieżka operatora przy trwałym ? (FR-W-P3-05) |
+| DA-07 | 47 | bundle w rekordzie | obowiązkowy, 3a świeże | zgoda |
+| DA-08 | 48 | IPC tylko do odczytu | bajty z bufora | zgoda |
+| DA-09 | 55 | kwalifikacja eksportu recenzji | (a) `ReviewExport`, gitdir 3a | zgoda |
+| DA-10 | 56 | inna wersja Git | 3a + ścisłe 3b, 3c ta sama wersja | zgoda |
+| DA-11 | 57 | raport za duży | `report.state = refused` | zgoda |
