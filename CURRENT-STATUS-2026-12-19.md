@@ -49,6 +49,27 @@ Studium źródła aktualności W-10 (`74b9c5c6eed1edb8c5656489d40c4b1a1d36d88503
 
 **Stan po rundzie 2.** Ścieżka MVP: projekty PKG-W/PKG-A przyjęte, gotowe do syntetycznego planu implementacji. NQ-RETRY-01: broker bez otwartych P1 w ocenie Codex A, walidator do przeprojektowania; D-NQ-123 zablokowane. B3.1 i AUTH-NQ-A–H bez zmian (zamknięte).
 
+## Runda 3 · stan na 19:40
+
+**NQ-RETRY-01 jest na main.** [PR #108](https://github.com/radekgosciniak/AI-Development-Team/pull/108) scalony jako `e7d93ed`. Zmiana dotyczy wyłącznie testów (nowy cel `nq_retry_model`). Syntetyczna akceptacja strukturalna D-NQ-159 została przyznana ([D-NQ-190](PKG-Q-NATIVE-DECISIONS-2026-12-14.md)). D-NQ-123 pozostaje zablokowane.
+
+| Zlecenie | Kandydat | Recenzja | Werdykt | Raport SHA-256 | Dalej |
+|---|---|---|---|---|---|
+| NQ-RETRY walidator (spec + S0–S8 + FIX-01/02) | `645820d` → main `e7d93ed` | **Codex A** | PASS WITH NOTES; FAST 183/183, 0/354 błędnych wariantów, mutacje 474/482 (0 otwartych) | `f2e329f4c1abb7c3b57cf457c03e290be1d19b1d9247d1a32aa26097d12f08b1` | Scalony ([D-NQ-190](PKG-Q-NATIVE-DECISIONS-2026-12-14.md)) |
+| TB-E4-SYN-01-FIX-08 (bliźniaki t01x–t51x) | `c940a2c` | **Codex A** | PASS WITH NOTES (2 P3) | `1bd9b197…c5cb5` | Opcjonalny FIX-09 dla P3 |
+| PS3-SYN-02 (V2, ograniczone oczekiwanie) | `06e23e9` | **Codex B** | PASS WITH NOTES (0/0/5) | `e5f8e4e0e6e849fe934660622ca330a61086075498ec006c7177f758ca341532` | [D-NQ-187, D-NQ-195](PKG-Q-NATIVE-DECISIONS-2026-12-14.md) |
+| PS-2-SYN-01 (model + FIX-01..03) | `a667d52` | **Codex B** | CHANGES REQUIRED (0/2/1, tylko walidator) | `1e14eb48050c116785aea250291225536276bf8207cf4e6515f3be04e75948b5` | Pętla zatrzymana; specyfikacja walidatora ([D-NQ-192, D-NQ-194](PKG-Q-NATIVE-DECISIONS-2026-12-14.md)) |
+| PS-2 walidator SPEC-01 → FIX-02 | dokumenty | **Codex B** | CHANGES REQUIRED (7 → 6 → 4 P2) | `c2255b1a18d81564217d4e06ca2892aed1dabf0d330c0ef7dd838a37c9f48623` | Wiążący aneks FIX-03, kontrola zgodności Codex B, potem S0–S6 |
+| E4-PS3-ORDER-01 (S-6) + FIX-01/02 | `ae6c447` | **Codex B** | CHANGES REQUIRED (0/4/1, tylko checker) | `d8af05a887899447e8f0e52c3fff53bbf103109ba2129885556d29ea3709597e` | Pętla zatrzymana; specyfikacja checkera ([D-NQ-193](PKG-Q-NATIVE-DECISIONS-2026-12-14.md)) |
+| S-6 CHECKER-SPEC-01 | dokument | **Codex B** | CHANGES REQUIRED (0/7/2) | `2b5f137683b3765bcea17f91a8592a73ab265fece49c1b63c4026a0224bff705` | FIX-01 czeka na recenzję delta Codex B (limit Codex do 21:36) |
+| PKG-W/A S0–S4 (+FIX) | `feat/pkgw-s4` @ `4cf410c` | subagent Claude | PASS WITH NOTES, 0 P1/P2 w każdym wycinku; FAST 157/0, INTEGRATION 95/0/1 | S4-FIX-01 `4cb8e77d549e03ab728068d3629e857bdc2c7764daf069c8074cc1eec7a3339c` | [D-MVP-58–63](PKG-W-A-MVP-DECISIONS-2026-12-19.md); S5 w toku |
+
+**Wniosek rundy.** Poprawki punktowe walidatorów i checkerów śladu (NQ-RETRY, PS-2, S-6) nie zbiegały się. Za każdym razem pomogło dopiero zatrzymanie pętli i napisanie specyfikacji z niezależnym kryterium pomiaru. NQ-RETRY przeszedł tę drogę do końca. PS-2 i S-6 są na etapie specyfikacji.
+
+**Do zrobienia przez operatora.** Aktualizacja Git na hoście 2.49.0 → ≥2.49.1/2.50.1 ([D-MVP-61](PKG-W-A-MVP-DECISIONS-2026-12-19.md)), potem powtórzenie INTEGRATION S2.
+
+Bez działań natywnych, TPM, P10 i logowań. FULL nie był uruchamiany. 36 znanych awarii `provider_accounts::recovery` poza pomiarem. AUTH-NQ-A–H pozostają zamknięte.
+
 ## Następna runda
 
 [Zadania rundy 2](NEXT-WORK-2026-12-19.md).
