@@ -161,6 +161,10 @@ Static PKG-2 scoping is approved. No PKG-2 implementation, schema release or oth
 
 | D-TI-98 | Accept the independent P0–P2 pilot verdict and authorize [merge of PR #106](TEST-INFRA-PKG-1-MERGE-01.md) only from `fb844b40baddfe2e172990a1df4654c28125a997` into `4ca6728cdd969244af12cd89c250b0352c14114c` with an ordinary two-parent merge commit. The Vite update remains separate. |
 
+| D-TI-99 | Authorize re-pinning the five SHA-256 expectations in the F1.1 guard tests for the Vite 7.3.8 candidate: `package.json` and `package-lock.json` in both guards, plus the cascading pin of `tests/command-center-foundation.test.mjs` in the contracts test. Only expected hash literals change; assertion logic stays unchanged. |
+
+| D-TI-100 | Accept the Claude subagent review of UI-VITE-UPDATE-01 (PASS WITH NOTES, SHA-256 `f9fbf0f3f705e9168d2c71bcee51d33fe0a4f332818dfc052b9342ec69b71d5c`) and merge on FAST UI without FULL. Done: [PR #107](https://github.com/radekgosciniak/AI-Development-Team/pull/107), merge `264a571a0c9c1e064f8e7ac1be73ab1676315831`, tree equal to the reviewed candidate `f5bdcbd0`. Post-merge verification by a Claude subagent PASS (`4ed5cea125e5b76c581e36247662b459a1cbf687b96dfdd22597df60ce828522`). esbuild 0.27.7 (low, dev server only) remains open. |
+
 ## Deferred decisions
 
 D-TI-02–04 and D-TI-07–17 remain open only where not resolved by the later scope decisions. PKG-1 does not authorize PKG-2+, a formal schema release, automatic failure reclassification, baseline management, PKI generation, a collector run, retention cleanup or GUI work. The original FULL approval requirement remains in force. Until the authorization mechanism is settled, keep FULL disabled in the runner if authorization cannot be established.
