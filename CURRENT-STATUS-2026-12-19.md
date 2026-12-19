@@ -33,6 +33,22 @@ Wyniki liczbowe:
 
 Najkrótsza droga do AUTH-NQ-C prowadzi przez 8 kroków syntetycznych i 9 natywnych (szkic B3.1-CLOSURE-PLAN-01). Profil laboratoryjny P-10: nie teraz ([D-NQ-175](PKG-Q-NATIVE-DECISIONS-2026-12-14.md)).
 
+## Koniec dnia · runda 2
+
+| Zlecenie | Kandydat | Recenzja | Werdykt | Raport SHA-256 | Dalej |
+|---|---|---|---|---|---|
+| TB-E4-SYN-01-FIX-06-COORD | `c87f201` | subagent Claude (delta) | PASS WITH NOTES (0/0/2 P3) | `f025c7724606f0d16a9aad8534e8effb64a9e05060445254476eb54c05e50476` | P3-A → [D-NQ-185](PKG-Q-NATIVE-DECISIONS-2026-12-14.md). Recenzja Codex A FIX-05+FIX-06 wymagana |
+| PKG-W/PKG-A FIX-01 | dokumenty `9ab1f01d…`, `eaac8657…` | subagent Claude (delta) | PASS WITH NOTES (W 0/1/6, A 0/0/5) | `7ce1b76c6d4845359cf5c988894e05bc55d9fbd02eaf14770fe6b6576ccc4e69` | W-P1-01 zamknięte przy układzie A′. FIX-02 |
+| PKG-W/PKG-A FIX-02 | dokumenty `82281f20…`, `5b92fb35…` | subagent Claude (delta) | PASS WITH NOTES (0/0/10 P3) | `0392ea19904f956e96101b9179ffba9b47d9b56f5d6d6e69124f5e2dd95f6664` | [D-MVP-29–57 zatwierdzone](PKG-W-A-MVP-DECISIONS-2026-12-19.md) |
+| NQ-RETRY-01-FIX-01 | `fd5f89f7` | **Codex A** | CHANGES REQUIRED (4 P1, 2 P2) | `708a1bf746a833d0b65fcbcd10112d9ad5f501e754836b8510b9a8f8d683092a` | FIX-02-COORD |
+| NQ-RETRY-01-FIX-02-COORD | `09cc5836` | **Codex A** | CHANGES REQUIRED (zamknięte P1-1..3, P2-1) | `adfd06e968a8e33e33a98532a683822403c4062f664b64868a63096ae383307d` | FIX-03-COORD |
+| NQ-RETRY-01-FIX-03-COORD | `98e65f50` | **Codex A** | CHANGES REQUIRED (zamknięte P1-4; regresja P1-3) | `7b85e2f785c3632e85459a9cb3c3e4ad25dcbe3afc646ef7cfdbfef7ee619558` | FIX-04-COORD |
+| NQ-RETRY-01-FIX-04-COORD | `b21ada96` | **Codex A** | CHANGES REQUIRED (wszystkie P1 zamknięte; walidator 122/354 = 34,5% akceptacji błędnych wariantów) | `a3e999d92d2ec5dd673cbfda875604b5640fcb1ed073ac6d4b9d1ca8154c326b` | Pętla zatrzymana, [D-NQ-186](PKG-Q-NATIVE-DECISIONS-2026-12-14.md) |
+
+Studium źródła aktualności W-10 (`74b9c5c6eed1edb8c5656489d40c4b1a1d36d885038bd7356d0c65e8f31f052a`) → [D-NQ-180–184](PKG-Q-NATIVE-DECISIONS-2026-12-14.md).
+
+**Stan po rundzie 2.** Ścieżka MVP: projekty PKG-W/PKG-A przyjęte, gotowe do syntetycznego planu implementacji. NQ-RETRY-01: broker bez otwartych P1 w ocenie Codex A, walidator do przeprojektowania; D-NQ-123 zablokowane. B3.1 i AUTH-NQ-A–H bez zmian (zamknięte).
+
 ## Następna runda
 
 [Zadania rundy 2](NEXT-WORK-2026-12-19.md).
