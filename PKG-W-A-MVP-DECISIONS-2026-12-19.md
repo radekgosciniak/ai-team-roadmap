@@ -41,7 +41,7 @@
 | DA-10 | 56 | inna wersja Git | 3a + ścisłe 3b, 3c ta sama wersja | zgoda |
 | DA-11 | 57 | raport za duży | `report.state = refused` | zgoda |
 
-## Runda 3 · decyzje wdrożeniowe (D-MVP-58–63)
+## Runda 3 · decyzje wdrożeniowe (D-MVP-58–67)
 
 Plan implementacji PKG-W-A-IMPL-PLAN-01-FIX-01. Recenzje subagentów Claude są wstępne według DECYZJA-01. Żadna decyzja nie autoryzuje realnego zapisu (D-MVP-34) ani działań natywnych.
 
@@ -54,6 +54,8 @@ Plan implementacji PKG-W-A-IMPL-PLAN-01-FIX-01. Recenzje subagentów Claude są 
 | 62 | S3: errata planu — termin `project_folders::` (0 testów) zastąpiony `execution_workspace::it_normalize_tests`. Limity gitdir 100 000 wpisów, 2 GiB łącznie, 2 GiB na plik, ścieżka 259 jako startowe (addendum DW-10). Create odmawia, gdy ścieżka gitdir + 80 > 259. R-01 bez deklaracji weryfikacji natywnej do testu z uprawnieniem do symlinków. Skan drzewa przed każdym wywołaniem Git (G-01 krok 1) wiążący od S4. |
 | 63 | S4: R-17 po fetch do gitdir backendu (errata projektu). Limity rozmiaru drzewa sprawdzane przed checkout przez `ls-tree -r -l -z` w S5. `sourceRootDigest` tymczasowo z digestu ścieżki, do powiązania z `rootDigest` w wycinku admit/bind. `.trash` obowiązkowe w ścieżce D. |
 | 64 | S5 (P2-1 wydajność audytu A): wszystkie bloby audytu jednym wywołaniem Git z tych samych buforów, bez filtrów; skan G-01 przed każdym wywołaniem. Kody `auditRetry`, `workspaceAudited`, `reportInvalid` przyjęte. Realizacja: `git apply --cached --binary` (istniejący wiersz G-03), ≤4 wywołania, 1200 plików 24,6 s. |
-| 65 | S5-FIX-03 (P2-N1): łatka audytu A dzielona na porcje ≤256 MiB danych, G-01 przed każdą porcją; kontrakt DW-10 1 GiB zachowany bez nowego kodu błędu (limit Git 1023 MiB na łatkę). Testy na mutanty M5 i M6b. |
+| 65 | S5-FIX-03 (P2-N1): łatka audytu A dzielona na porcje ≤256 MiB danych, G-01 przed każdą porcją; kontrakt DW-10 1 GiB zachowany bez nowego kodu błędu (limit Git 1023 MiB na łatkę). Testy na mutanty M5 i M6b. 21.12.2026, wariant (a), rejestr DECYZJA-33; Q-FX03-1 (koordynator): wiąże ścisłe ≤256 MiB na porcję, „≤8 wywołań dla 1 GiB” było szacunkiem. |
+| 66 | 21.12.2026 · S6 Q-S6-1..3, wariant (a)/(a)/(a): `core.commitGraph=false` w G-02 + zakaz `objects/info/commit-graph(s)` w G-01; `GIT_AUTHOR_DATE`/`GIT_COMMITTER_DATE` tylko dla `CommitTree`, wyłącznie z `createdAt` (lista 14 → 16); indeks tymczasowy w `<app_data>\execution-git-tmp\<workspaceId>.p3.index`, lista dozwolonych wpisów gitdir `HEAD`, `config`, `objects`, `refs`, `packed-refs`. Wyjątkowa, jawna zmiana dwóch przypiętych testów S2 (tylko rozszerzenie oczekiwań). Uzasadnienie: izolacja wszystkich operacji i deterministyczne K zgodnie z C-02. Rejestr DECYZJA-36. |
+| 67 | 21.12.2026 · P3-10, wariant (a): G-02 GLOBAL_FLAGS + `-c core.multiPackIndex=false -c pack.useBitmaps=false` (43 → 47 pozycji, na końcu); jedyna edycja istniejącego testu `git_ops_tests::g02_global_flags_exact`, RED przed GREEN, realizacja w S7a. Uzasadnienie: podrzucone MIDX/bitmapy w `objects/pack` mogłyby wpływać na odczyt i bundle; flaga usuwa TOCTOU skanu. Rejestr DECYZJA-39. |
 
-Stan wycinków: S0, S1, S2 (+FIX-01), S3 (+FIX-01), S4 (+FIX-01) — PASS WITH NOTES w recenzjach wstępnych, 0 P1/P2. Ostatnia baza `feat/pkgw-s4` @ `4cf410c`: FAST 157/0, INTEGRATION 95/0/1. S5 + FIX-01/02 (`a67ced1`): recenzja wstępna PASS WITH CONDITIONS (0/1/8), FAST 188/0, INTEGRATION 107/0/1; S5-FIX-03 w toku.
+Stan wycinków: S0, S1, S2 (+FIX-01), S3 (+FIX-01), S4 (+FIX-01) — PASS WITH NOTES w recenzjach wstępnych, 0 P1/P2. Ostatnia baza `feat/pkgw-s4` @ `4cf410c`: FAST 157/0, INTEGRATION 95/0/1. S5 + FIX-01/02 (`a67ced1`): recenzja wstępna PASS WITH CONDITIONS (0/1/8), FAST 188/0, INTEGRATION 107/0/1; S5-FIX-03 (0/0/6) i S5-FIX-04 przyjęte wstępnie (FAST 200/0); S6 + S6-FIX-01 (`9680efa`) S6 ACCEPTED (wstępnie), FAST 238/0, INTEGRATION 15/0; S7a w toku (z D-MVP-67).
