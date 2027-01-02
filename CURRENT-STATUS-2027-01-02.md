@@ -25,7 +25,7 @@ Przeszkoda z 1.01 (FAST 640/641) jest zamknięta: maszyna testowa pracuje na Git
 | Pakiet | Stan | Co zostało |
 |---|---|---|
 | DECYZJA-60 (B) i DECYZJA-65, skanery testowe | Poprawka FIX-09 zacommitowana lokalnie; zmiany istniejących testów zatwierdził operator. Poprzednia recenzja Codexa: CHANGES REQUIRED 0/2/0 | końcowe FAST i INTEGRATION, recenzja delta |
-| PKG-F F0–F7, F-HOST-U, F-SUP | Połączony lokalnie z PKG-W/A S0–S9; FAST i INTEGRATION 1244/0/1, testy okna 15/0/4 | dołączenie skanerów, FULL, zgoda na PR i scalenie |
+| PKG-F F0–F7, F-HOST-U, F-SUP | Połączony lokalnie z PKG-W/A S0–S9; FAST i INTEGRATION 1244/0/1, testy okna 15/0/4 | dołączenie skanerów i poprawki PKG-F-CLOCK-01, FULL, zgoda na PR i scalenie |
 | PKG-W-GIT-01 (DECYZJA-61, 62, 64) | Kod **przyjęty** przez Codexa 0/0/0, niescalony. Kwalifikacja G4 w toku | patrz niżej |
 | PKG-U U3, część niezależna | **Przyjęta**, niescalona | FULL, PR |
 
@@ -49,12 +49,13 @@ Wszystkie zatwierdził operator. Opis: [PKG-W/A · decyzje bez numeru D-MVP](PKG
 | DECYZJA-63 (a) | dwa pomocniki testowe PKG-W/A dostosowane do PKG-F; wykonane przy łączeniu |
 | DECYZJA-64 | PKG-W-GIT-01 według specyfikacji SPEC-01-FIX-03 |
 | DECYZJA-65 | skanery sprawdzają identyfikatory także w plikach uznanych za testowe; z późniejszymi zgodami na wskazane zmiany testów |
+| DECYZJA-66 | pięć pomysłów z zewnętrznych repozytoriów w planie F8, REV-05, U4–U6 i PKG-E2E |
 | 2.01.2027 | limit procesów `fetch` i `bundle` 5 → 6 (zmienia DECYZJĘ-23, O-1) |
 
 ## Kolejność prac
 
 1. **Skanery** (DECYZJA-60 i 65): końcowe testy i recenzja.
-2. **PKG-F:** dołączenie skanerów, FULL, zgoda na PR i scalenie.
+2. **PKG-F:** dołączenie skanerów i poprawki PKG-F-CLOCK-01, FULL, zgoda na PR i scalenie.
 3. **PKG-W-GIT-01:** limit procesów, koniec G4, recenzja, FULL, PR.
 4. **PKG-U U3, część niezależna:** FULL, PR. Potem okablowanie U3 i U4–U6.
 5. **PKG-F F3b, F8 i REV-05**, następnie PKG-E2E.
@@ -75,18 +76,21 @@ Wszystkie zatwierdził operator. Opis: [PKG-W/A · decyzje bez numeru D-MVP](PKG
 
 **Ścieżki B3.1 / Trust Broker.** Bez zmian: PS-2 i S-6 zaparkowane, wznowienie tylko osobną decyzją.
 
-## Zewnętrzne repozytoria: gdzie warto z nich skorzystać
+## Zewnętrzne repozytoria: pięć pomysłów w planie (DECYZJA-66)
 
-Operator polecił korzystać z zapisanych repozytoriów tam, gdzie się to opłaca. Podstawa: [mapa repozytoriów](EXTERNAL-REPOSITORIES-ADOPTION-MAP.md). To plan porównania, nie wynik; przypięte wersje trzeba najpierw obejrzeć ponownie.
+Porównanie z AionCore, AionUi i Agenting OS w przypiętych wersjach z [mapy repozytoriów](EXTERNAL-REPOSITORIES-ADOPTION-MAP.md) jest zakończone (czytanie źródeł, bez uruchamiania). Operator zatwierdził dopisanie pięciu pomysłów do planu. Bierzemy pomysły, nie kod; bez nowych zależności.
 
-| Krok | Repozytorium | Co porównać |
+| # | Pomysł | Krok |
 |---|---|---|
-| PKG-U U4–U6 | AionUi, Agenting OS | pokazywanie stanu, historii i przeglądu zmian, z zachowaniem zatwierdzonego UX |
-| REV-05, F8 | AionCore | dzierżawy zadań, potwierdzenia, wznowienie po awarii |
-| PKG-E2E | Agenting OS | uruchamianie Codex i Claude CLI, sprawdzanie logowania, przerwanie pracy |
-| Po MVP | ECC | porządkowanie worktree i paczki dowodów z testów |
+| 1 | „Anuluj” zatrzymuje pracującego agenta, a program potwierdza koniec procesu | F8 i REV-05 (kontrakt), PKG-E2E (działanie) |
+| 2 | sprawdzenie logowania i limitu dostawcy, zanim zadanie zużyje próbę | F8 i REV-05 |
+| 3 | obsługa odpowiedzi prawdziwych agentów: odmowa narzędzia, zdarzenia limitu, rozmiar danych | PKG-E2E |
+| 4 | lista zmienionych plików z liczbą dodanych i usuniętych linii | PKG-U U4 lub U6 |
+| 5 | pasek kroków: implementacja, QA, recenzja, decyzja operatora | PKG-U U4 |
 
-Dla PKG-W-GIT-01 i skanerów mapa nie wskazuje przydatnego wzorca. Bez zmian: korzystamy z pomysłów, nie z kodu. Import kodu lub nowa zależność wymaga przeglądu licencji i bezpieczeństwa oraz osobnej zgody.
+Nowe ustawienia CLI potrzebne w punkcie 3 wymagają osobnej kwalifikacji przed PKG-E2E (D-MVP-92).
+
+**PKG-F-CLOCK-01:** porównanie ujawniło też błąd w PKG-F, jeszcze przed scaleniem. Raport agenta dostawał czas rozpoczęcia pracy zamiast zakończenia, więc limit czasu zadania nie działał zgodnie ze specyfikacją. Poprawka i testy są napisane, czekają na uruchomienie i recenzję; wejdą do PKG-F przed FULL.
 
 ### Otwarte pozycje operatora
 
