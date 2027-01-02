@@ -105,6 +105,15 @@ Stan wycinków: S0, S1, S2 (+FIX-01), S3 (+FIX-01), S4 (+FIX-01) — PASS WITH N
 | DECYZJA-57 | 23.12.2026 · wariant (a): zaostrzenie istniejącego testu statycznego S8. Wykonane i przyjęte na gałęzi S9. |
 | DECYZJA-58 | 23.12.2026 · przyspieszenie: 1) scalanie przyjętych etapów na bieżąco, PR per pakiet, FULL przed scaleniem zmian w Rust; 2) uwagi P3 do backlogu, runda FIX tylko przy P1 lub P2; 3) PKG-U równolegle od części niezależnych. Od 1.01.2027 każde scalenie do main wymaga zgody operatora. |
 | DECYZJA-59 | 23.12.2026 · wariant (a): zamknięta lista wyjątków w dwóch istniejących testach statycznych, tak aby `workflow_ipc` mógł korzystać z fasady `execution_workflow`. Do wykonania przy okablowaniu U3/U4. |
-| DECYZJA-60 | 23.12.2026 · wariant (B): dwa testy statyczne PKG-W/A pomijają pliki testowe zadeklarowane w pliku nadrzędnym dokładnie jako `#[cfg(test)]` + `mod x;`; inne formy nadal są skanowane i mają kontrole RED. Testy PKG-F bez zmian. Warunek scalenia PKG-F. W toku. |
+| DECYZJA-60 | 23.12.2026 · wariant (B): dwa testy statyczne PKG-W/A pomijają pliki testowe zadeklarowane w pliku nadrzędnym dokładnie jako `#[cfg(test)]` + `mod x;`; inne formy nadal są skanowane i mają kontrole RED. Testy PKG-F bez zmian. Warunek scalenia PKG-F. Uzupełnione przez DECYZJA-65; stan 2.01.2027: końcowe testy i recenzja. |
 | DECYZJA-61 | 1.01.2027 · PKG-W: obsługa układu `ucrt64` w Git for Windows obok `mingw64`. Zamknięta lista dwóch układów, te same kontrole dla obu, instalacja niepełna lub niejednoznaczna odrzucana. Część pakietu PKG-W-GIT-01. |
 | DECYZJA-62 | 1.01.2027 · PKG-W: duże pliki przy Git 2.55 i nowszych, wariant (a): inna droga zapisu dużych plików w audycie, bo `git apply` jest tam znacznie wolniejszy, a limit DW-10 (100 MiB na plik) ma pozostać osiągalny. Zmieni ustalenie D-MVP-64. Pakiet PKG-W-GIT-01 idzie osobno od scalenia PKG-W/A: specyfikacja i jej recenzja, potem RED, GREEN i recenzja. Zmiana istniejących testów wymaga osobnej zgody. W toku jest specyfikacja. |
+
+## Runda 3 · decyzje operatora z 1.01.2027 (późniejsze) i 2.01.2027 (bez numeru D-MVP)
+
+| Rejestr | Rozstrzygnięcie |
+|---|---|
+| DECYZJA-63 | 1.01.2027 · wariant (a): dwa pomocniki testowe PKG-W/A dostają pole `registry_digest: None` przy łączeniu z PKG-F. Asercje bez zmian. Wykonane. |
+| DECYZJA-64 | 1.01.2027 · PKG-W-GIT-01 według SPEC-01-FIX-03, odpowiedzi Q-1–Q-8 zgodnie z rekomendacją: zapis dużych plików przez `unpack-objects`, próg 1 MiB tymczasowy do pomiarów G4, minimum Git 2.49.0 bez górnej granicy, wersja uznana za sprawdzoną dopiero po kwalifikacji. |
+| DECYZJA-65 | 1.01.2027 · w plikach pominiętych jako testowe skanery nadal sprawdzają identyfikatory, bez treści napisów. Uzupełnienia z 1.01 i 2.01.2027: zgoda na wskazane zmiany oczekiwań i danych w testach skanerów. |
+| DECYZJA-23, O-1 (zmiana) | 2.01.2027 · limit procesów dla `fetch` i `bundle` z 5 na 6, po pomiarze na Git 2.56.1.2; granica 8 bez zmian. Nowy stały test na 300 plikach, istniejące testy bez zmian. Kod przygotowany, niescalony. |
